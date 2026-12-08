@@ -1,5 +1,7 @@
 # ESG Sustainability Intelligence Platform — System Architecture
 
+![System Architecture Diagram](system_architecture.svg)
+
 ## 1. High-Level Multi-Agent Architecture
 
 ```mermaid

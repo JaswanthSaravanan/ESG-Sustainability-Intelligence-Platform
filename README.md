@@ -23,7 +23,9 @@ Target frameworks: **BRSR**, **GRI**, **IFRS S1/S2**, **ESRS**, and **GHG Protoc
   12. `Report Generation Agent` — Compiles citation-backed Markdown ESG Sustainability Intelligence Reports.
 
 - **Architecture Diagram & Database Schema**:
+  - Visual Architecture Diagram (SVG): [`architecture/system_architecture.svg`](architecture/system_architecture.svg)
   - System architecture & Mermaid diagram: [`architecture/system_architecture.md`](architecture/system_architecture.md)
+  - Benchmark & Accuracy Report: [`reports/BENCHMARK_REPORT.md`](reports/BENCHMARK_REPORT.md)
   - Full SQLite schema (14 tables covering checkpoints, executions, LLM/tool telemetry, metrics, evidence chunks, calculations, conflicts, compliance, questionnaires, approvals, reports): [`database/schema.sql`](database/schema.sql)
 
 ---
