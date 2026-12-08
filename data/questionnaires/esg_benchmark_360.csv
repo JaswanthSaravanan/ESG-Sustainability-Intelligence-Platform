@@ -1,0 +1,361 @@
+Item_Ref,ESG_Domain,Standard_Tag,Disclosure_Prompt,Target_UOM
+ESG-Q-0001,Environmental,GHG Protocol Scope 1 / GRI 305-1,What were the organization's total Scope 1 direct greenhouse gas emissions during the reporting year?,tonnes CO2e
+ESG-Q-0002,Environmental,GHG Protocol Scope 2 Location / GRI 305-2,What are the organization's Scope 2 location-based indirect GHG emissions?,tonnes CO2e
+ESG-Q-0003,Environmental,GHG Protocol Scope 2 Market / ESRS E1-6,What are the organization's Scope 2 market-based indirect GHG emissions?,tonnes CO2e
+ESG-Q-0004,Environmental,GHG Protocol Scope 3 / IFRS S2-29,What were the organization's total Scope 3 value chain GHG emissions?,tonnes CO2e
+ESG-Q-0005,Environmental,GRI 302-1 / BRSR P6-E1,What was total electricity consumption across operations during the reporting year?,MWh
+ESG-Q-0006,Environmental,GRI 302-1 / ESRS E1-5,What was the total renewable energy consumption during the reporting year?,MWh
+ESG-Q-0007,Environmental,GRI 303-5 / BRSR P6-E3,What was the organization's total net water consumption during the reporting year?,kilolitres
+ESG-Q-0008,Environmental,GRI 303-3 / BRSR P6-E3,What was total water withdrawal across all sources during the reporting year?,kilolitres
+ESG-Q-0009,Environmental,GRI 306-3 / BRSR P6-E9,What was the total weight of waste generated during the reporting year?,tonnes
+ESG-Q-0010,Environmental,GRI 306-4 / ESRS E5-5,What was the total weight of waste recycled or diverted from disposal?,tonnes
+ESG-Q-0011,Environmental,GHG Protocol / BRSR / IFRS S2,"What are the total combined Scope 1, Scope 2, and Scope 3 emissions (location-based)?",tonnes CO2e
+ESG-Q-0012,Social,GRI 2-7 / BRSR Sec A-20,What is the total number of permanent/full-time employees in the workforce?,employees
+ESG-Q-0013,Social,GRI 405-1 / ESRS S1-9,What percentage of the total workforce identifies as women?,%
+ESG-Q-0014,Social,BRSR P3-E11 / GRI 403-9,What is the Lost Time Injury Frequency Rate (LTIFR) for employees?,rate
+ESG-Q-0015,Social,GRI 404-1 / BRSR P3-E8,What were the total or average employee training hours during the reporting year?,hours
+ESG-Q-0016,Governance,GRI 2-9 / ESRS 2 GOV-1,What percentage of the Board of Directors consists of independent directors?,%
+ESG-Q-0017,Governance,BRSR P1-E4 / GRI 205-3,"How many confirmed incidents of corruption, bribery, or ethics violations occurred?",count
+ESG-Q-0018,Environmental,IFRS S2 / PCAF,Disclose financed emissions (Scope 3 Category 15) across corporate investment portfolios.,tonnes CO2e
+ESG-Q-0019,Environmental,GHG Protocol Scope 1 / GRI 305-1,Provide total direct (Scope 1) GHG emissions from stationary and mobile fuel combustion.,tonnes CO2e
+ESG-Q-0020,Environmental,GHG Protocol Scope 2 Location / GRI 305-2,Disclose Scope 2 emissions calculated using grid-average location-based emission factors.,tonnes CO2e
+ESG-Q-0021,Environmental,GHG Protocol Scope 2 Market / ESRS E1-6,"Disclose Scope 2 emissions calculated using contractual instruments (RECs, PPAs, supplier factors).",tonnes CO2e
+ESG-Q-0022,Environmental,GHG Protocol Scope 3 / IFRS S2-29,Disclose indirect upstream and downstream Scope 3 carbon emissions.,tonnes CO2e
+ESG-Q-0023,Environmental,GRI 302-1 / BRSR P6-E1,Provide total purchased electricity consumed in MWh (or normalized energy units).,MWh
+ESG-Q-0024,Environmental,GRI 302-1 / ESRS E1-5,"Disclose total energy consumed from solar, wind, hydro, and other renewable sources.",MWh
+ESG-Q-0025,Environmental,GRI 303-5 / BRSR P6-E3,Disclose total water consumed across operations in kilolitres or cubic meters.,kilolitres
+ESG-Q-0026,Environmental,GRI 303-3 / BRSR P6-E3,"Disclose total water withdrawn (municipal, groundwater, surface) in kilolitres.",kilolitres
+ESG-Q-0027,Environmental,GRI 306-3 / BRSR P6-E9,Disclose total solid and hazardous waste generated in metric tonnes.,tonnes
+ESG-Q-0028,Environmental,GRI 306-4 / ESRS E5-5,Disclose total recycled and recovered waste in metric tonnes.,tonnes
+ESG-Q-0029,Environmental,GHG Protocol / BRSR / IFRS S2,"Provide total gross greenhouse gas emissions across Scopes 1, 2, and 3.",tonnes CO2e
+ESG-Q-0030,Social,GRI 2-7 / BRSR Sec A-20,Disclose total employee headcount as of the end of the reporting year.,employees
+ESG-Q-0031,Social,GRI 405-1 / ESRS S1-9,Disclose women representation (%) across employees under GRI 405-1.,%
+ESG-Q-0032,Social,BRSR P3-E11 / GRI 403-9,Disclose workplace Lost Time Injury Frequency Rate under GRI 403-9.,rate
+ESG-Q-0033,Social,GRI 404-1 / BRSR P3-E8,Disclose total learning and upskilling hours delivered under GRI 404-1.,hours
+ESG-Q-0034,Governance,GRI 2-9 / ESRS 2 GOV-1,Disclose board independence percentage under GRI 2-9.,%
+ESG-Q-0035,Governance,BRSR P1-E4 / GRI 205-3,Disclose number of confirmed anti-corruption or bribery incidents under GRI 205-3.,count
+ESG-Q-0036,Environmental,IFRS S2 / PCAF,Provide internal carbon price per tonne CO2e applied to capital expenditure decisions.,tonnes CO2e
+ESG-Q-0037,Environmental,GHG Protocol Scope 1 / GRI 305-1,Disclose absolute Scope 1 CO2e emissions across operational boundaries.,tonnes CO2e
+ESG-Q-0038,Environmental,GHG Protocol Scope 2 Location / GRI 305-2,Provide indirect emissions from purchased electricity under the location-based method.,tonnes CO2e
+ESG-Q-0039,Environmental,GHG Protocol Scope 2 Market / ESRS E1-6,Provide Scope 2 market-based CO2e emissions after renewable electricity procurement.,tonnes CO2e
+ESG-Q-0040,Environmental,GHG Protocol Scope 3 / IFRS S2-29,Provide total Scope 3 emissions in metric tonnes CO2e.,tonnes CO2e
+ESG-Q-0041,Environmental,GRI 302-1 / BRSR P6-E1,Disclose grid and purchased electricity usage across facilities.,MWh
+ESG-Q-0042,Environmental,GRI 302-1 / ESRS E1-5,Provide renewable electricity and clean energy consumption in MWh.,MWh
+ESG-Q-0043,Environmental,GRI 303-5 / BRSR P6-E3,Provide net water consumption (withdrawal minus discharge) under GRI 303-5.,kilolitres
+ESG-Q-0044,Environmental,GRI 303-3 / BRSR P6-E3,Provide total water intake/withdrawal under GRI 303-3.,kilolitres
+ESG-Q-0045,Environmental,GRI 306-3 / BRSR P6-E9,Provide total waste generation figure under GRI 306-3.,tonnes
+ESG-Q-0046,Environmental,GRI 306-4 / ESRS E5-5,Provide waste diverted from landfill via recycling under GRI 306-4.,tonnes
+ESG-Q-0047,Environmental,GHG Protocol / BRSR / IFRS S2,Report total carbon footprint summing direct and indirect value-chain emissions.,tonnes CO2e
+ESG-Q-0048,Social,GRI 2-7 / BRSR Sec A-20,Provide total workforce size under GRI 2-7.,employees
+ESG-Q-0049,Social,GRI 405-1 / ESRS S1-9,Provide gender diversity percentage (female share of workforce).,%
+ESG-Q-0050,Social,BRSR P3-E11 / GRI 403-9,Provide occupational health and safety LTIFR for BRSR Principle 3.,rate
+ESG-Q-0051,Social,GRI 404-1 / BRSR P3-E8,Provide employee training hours for BRSR Principle 3.,hours
+ESG-Q-0052,Governance,GRI 2-9 / ESRS 2 GOV-1,Provide independent directors share (%) on the Board for governance review.,%
+ESG-Q-0053,Governance,BRSR P1-E4 / GRI 205-3,Provide ethics and anti-corruption violation counts for BRSR Principle 1.,count
+ESG-Q-0054,Environmental,IFRS S2 / PCAF,Report biodiversity-sensitive sites located within UNESCO World Heritage protected zones.,tonnes CO2e
+ESG-Q-0055,Environmental,GHG Protocol Scope 1 / GRI 305-1,Report gross direct Scope 1 carbon emissions in metric tonnes CO2 equivalent.,tonnes CO2e
+ESG-Q-0056,Environmental,GHG Protocol Scope 2 Location / GRI 305-2,Report total Scope 2 location-based CO2e footprint for the reporting year.,tonnes CO2e
+ESG-Q-0057,Environmental,GHG Protocol Scope 2 Market / ESRS E1-6,Report net Scope 2 market-based GHG emissions under GHG Protocol Scope 2 Guidance.,tonnes CO2e
+ESG-Q-0058,Environmental,GHG Protocol Scope 3 / IFRS S2-29,Report Scope 3 value-chain greenhouse gas footprint under GRI 305-3.,tonnes CO2e
+ESG-Q-0059,Environmental,GRI 302-1 / BRSR P6-E1,Report annual electricity consumption under GRI 302-1.,MWh
+ESG-Q-0060,Environmental,GRI 302-1 / ESRS E1-5,Report annual renewable energy usage under ESRS E1-5.,MWh
+ESG-Q-0061,Environmental,GRI 303-5 / BRSR P6-E3,Report annual water consumption for BRSR Principle 6 Essential Indicator 3.,kilolitres
+ESG-Q-0062,Environmental,GRI 303-3 / BRSR P6-E3,Report annual water withdrawal for BRSR Principle 6.,kilolitres
+ESG-Q-0063,Environmental,GRI 306-3 / BRSR P6-E9,Report annual waste generated for BRSR Principle 6 Essential Indicator 9.,tonnes
+ESG-Q-0064,Environmental,GRI 306-4 / ESRS E5-5,Report annual recycled waste for BRSR Principle 6.,tonnes
+ESG-Q-0065,Environmental,GHG Protocol / BRSR / IFRS S2,Disclose combined GHG inventory total (Scope 1 + 2 + 3) in tonnes CO2e.,tonnes CO2e
+ESG-Q-0066,Social,GRI 2-7 / BRSR Sec A-20,Report total permanent employees for BRSR Section A.,employees
+ESG-Q-0067,Social,GRI 405-1 / ESRS S1-9,Report percentage of female employees for BRSR Section A.,%
+ESG-Q-0068,Social,BRSR P3-E11 / GRI 403-9,Report recordable injury / LTIFR rate across operations.,rate
+ESG-Q-0069,Social,GRI 404-1 / BRSR P3-E8,Report annual workforce training hours under ESRS S1-13.,hours
+ESG-Q-0070,Governance,GRI 2-9 / ESRS 2 GOV-1,Report board independence ratio under ESRS 2 GOV-1.,%
+ESG-Q-0071,Governance,BRSR P1-E4 / GRI 205-3,Report confirmed incidents of corruption/bribery under ESRS G1-4.,count
+ESG-Q-0072,Environmental,IFRS S2 / PCAF,Disclose Scope 3 Category 11 emissions from downstream sold products over product lifetime.,tonnes CO2e
+ESG-Q-0073,Environmental,GHG Protocol Scope 1 / GRI 305-1,State total Scope 1 emissions included in the statutory climate disclosure.,tonnes CO2e
+ESG-Q-0074,Environmental,GHG Protocol Scope 2 Location / GRI 305-2,State gross Scope 2 emissions using regional electricity grid factors.,tonnes CO2e
+ESG-Q-0075,Environmental,GHG Protocol Scope 2 Market / ESRS E1-6,State Scope 2 market-based emissions for GRI 305-2(b) compliance.,tonnes CO2e
+ESG-Q-0076,Environmental,GHG Protocol Scope 3 / IFRS S2-29,State absolute Scope 3 GHG emissions across relevant value chain categories.,tonnes CO2e
+ESG-Q-0077,Environmental,GRI 302-1 / BRSR P6-E1,State total electricity consumed for BRSR Principle 6 Essential Indicator 1.,MWh
+ESG-Q-0078,Environmental,GRI 302-1 / ESRS E1-5,State total renewable power procured or generated on-site.,MWh
+ESG-Q-0079,Environmental,GRI 303-5 / BRSR P6-E3,State total operational water usage in kilolitres.,kilolitres
+ESG-Q-0080,Environmental,GRI 303-3 / BRSR P6-E3,State total volume of water withdrawn across reporting facilities.,kilolitres
+ESG-Q-0081,Environmental,GRI 306-3 / BRSR P6-E9,State total operational waste generated in tonnes.,tonnes
+ESG-Q-0082,Environmental,GRI 306-4 / ESRS E5-5,State total tonnage of waste recycled or reused.,tonnes
+ESG-Q-0083,Environmental,GHG Protocol / BRSR / IFRS S2,What is the renewable energy share percentage of total electricity/energy consumed?,tonnes CO2e
+ESG-Q-0084,Social,GRI 2-7 / BRSR Sec A-20,State global employee headcount in FTE / employees.,employees
+ESG-Q-0085,Social,GRI 405-1 / ESRS S1-9,State women in workforce share (%) under ESRS S1-9.,%
+ESG-Q-0086,Social,BRSR P3-E11 / GRI 403-9,State Lost Time Injury Frequency Rate per million hours worked.,rate
+ESG-Q-0087,Social,GRI 404-1 / BRSR P3-E8,State total employee training & development hours.,hours
+ESG-Q-0088,Governance,GRI 2-9 / ESRS 2 GOV-1,State percentage of independent board members.,%
+ESG-Q-0089,Governance,BRSR P1-E4 / GRI 205-3,State count of substantiated ethics/bribery complaints.,count
+ESG-Q-0090,Environmental,IFRS S2 / PCAF,Provide percentage of executive compensation directly linked to Scope 3 reduction milestones.,tonnes CO2e
+ESG-Q-0091,Environmental,GHG Protocol Scope 1 / GRI 305-1,What is the verified Scope 1 direct emissions figure for the reporting period?,tonnes CO2e
+ESG-Q-0092,Environmental,GHG Protocol Scope 2 Location / GRI 305-2,What is the location-based Scope 2 GHG emission figure reported under IFRS S2?,tonnes CO2e
+ESG-Q-0093,Environmental,GHG Protocol Scope 2 Market / ESRS E1-6,Indicate indirect electricity emissions using the market-based accounting method.,tonnes CO2e
+ESG-Q-0094,Environmental,GHG Protocol Scope 3 / IFRS S2-29,What is the reported Scope 3 emission total for the fiscal year?,tonnes CO2e
+ESG-Q-0095,Environmental,GRI 302-1 / BRSR P6-E1,How many megawatt-hours (MWh) of electricity were consumed?,MWh
+ESG-Q-0096,Environmental,GRI 302-1 / ESRS E1-5,How many MWh of renewable energy were consumed across facilities?,MWh
+ESG-Q-0097,Environmental,GRI 303-5 / BRSR P6-E3,How many kilolitres of water were consumed in the reporting period?,kilolitres
+ESG-Q-0098,Environmental,GRI 303-3 / BRSR P6-E3,How many kilolitres of water were withdrawn from all sources?,kilolitres
+ESG-Q-0099,Environmental,GRI 306-3 / BRSR P6-E9,How many tonnes of waste were generated across facilities?,tonnes
+ESG-Q-0100,Environmental,GRI 306-4 / ESRS E5-5,How many tonnes of waste were recycled during the reporting year?,tonnes
+ESG-Q-0101,Environmental,GHG Protocol / BRSR / IFRS S2,Calculate the percentage of total energy/electricity sourced from renewable energy.,tonnes CO2e
+ESG-Q-0102,Social,GRI 2-7 / BRSR Sec A-20,How many total employees worked at the organization during the period?,employees
+ESG-Q-0103,Social,GRI 405-1 / ESRS S1-9,What is the share of women in the organization's workforce?,%
+ESG-Q-0104,Social,BRSR P3-E11 / GRI 403-9,What was the employee LTIFR during the reporting period?,rate
+ESG-Q-0105,Social,GRI 404-1 / BRSR P3-E8,How many training hours were completed by employees?,hours
+ESG-Q-0106,Governance,GRI 2-9 / ESRS 2 GOV-1,What is the board independence percentage?,%
+ESG-Q-0107,Governance,BRSR P1-E4 / GRI 205-3,How many anti-corruption incidents were recorded in the reporting period?,count
+ESG-Q-0108,Environmental,IFRS S2 / PCAF,State total plastic packaging recycled via closed-loop post-consumer collection programs.,tonnes CO2e
+ESG-Q-0109,Environmental,GHG Protocol Scope 1 / GRI 305-1,Indicate direct GHG emissions falling under Scope 1 boundary.,tonnes CO2e
+ESG-Q-0110,Environmental,GHG Protocol Scope 2 Location / GRI 305-2,Specify Scope 2 location-based indirect energy emissions across facilities.,tonnes CO2e
+ESG-Q-0111,Environmental,GHG Protocol Scope 2 Market / ESRS E1-6,What is the market-based Scope 2 total in tonnes CO2e?,tonnes CO2e
+ESG-Q-0112,Environmental,GHG Protocol Scope 3 / IFRS S2-29,Disclose Scope 3 indirect emissions included in IFRS S2 climate disclosures.,tonnes CO2e
+ESG-Q-0113,Environmental,GRI 302-1 / BRSR P6-E1,Specify organizational electricity consumption for the reporting period.,MWh
+ESG-Q-0114,Environmental,GRI 302-1 / ESRS E1-5,Specify clean/green energy consumption for the fiscal reporting period.,MWh
+ESG-Q-0115,Environmental,GRI 303-5 / BRSR P6-E3,Specify corporate water consumption across manufacturing or office sites.,kilolitres
+ESG-Q-0116,Environmental,GRI 303-3 / BRSR P6-E3,Specify freshwater and third-party water withdrawal volume.,kilolitres
+ESG-Q-0117,Environmental,GRI 306-3 / BRSR P6-E9,Specify corporate waste generation volume for ESRS E5-5.,tonnes
+ESG-Q-0118,Environmental,GRI 306-4 / ESRS E5-5,Specify waste diverted from disposal across reporting sites.,tonnes
+ESG-Q-0119,Environmental,GHG Protocol / BRSR / IFRS S2,What is the organization's waste recycling rate percentage?,tonnes CO2e
+ESG-Q-0120,Social,GRI 2-7 / BRSR Sec A-20,Specify total own workforce headcount under ESRS S1-6.,employees
+ESG-Q-0121,Social,GRI 405-1 / ESRS S1-9,Specify female workforce diversity percentage.,%
+ESG-Q-0122,Social,BRSR P3-E11 / GRI 403-9,Specify workplace safety LTIFR under ESRS S1-14.,rate
+ESG-Q-0123,Social,GRI 404-1 / BRSR P3-E8,Specify employee upskilling and safety training hours.,hours
+ESG-Q-0124,Governance,GRI 2-9 / ESRS 2 GOV-1,Specify independent director representation on the Board.,%
+ESG-Q-0125,Governance,BRSR P1-E4 / GRI 205-3,Specify confirmed bribery or corruption cases.,count
+ESG-Q-0126,Environmental,IFRS S2 / PCAF,Disclose suppliers audited under SA8000 social accountability standard in Tier 2 supply chain.,tonnes CO2e
+ESG-Q-0127,Environmental,GHG Protocol Scope 1 / GRI 305-1,Provide Scope 1 emissions reported under BRSR Principle 6 / IFRS S2.,tonnes CO2e
+ESG-Q-0128,Environmental,GHG Protocol Scope 2 Location / GRI 305-2,How much Scope 2 CO2e was emitted from grid electricity (location-based)?,tonnes CO2e
+ESG-Q-0129,Environmental,GHG Protocol Scope 2 Market / ESRS E1-6,Disclose market-based Scope 2 figure reflecting renewable energy certificates.,tonnes CO2e
+ESG-Q-0130,Environmental,GHG Protocol Scope 3 / IFRS S2-29,"Specify total Scope 3 CO2e across purchased goods, travel, and use of products.",tonnes CO2e
+ESG-Q-0131,Environmental,GRI 302-1 / BRSR P6-E1,Provide purchased electricity volume used in Scope 2 calculations.,MWh
+ESG-Q-0132,Environmental,GRI 302-1 / ESRS E1-5,Provide renewable energy consumption used to calculate renewable share %.,MWh
+ESG-Q-0133,Environmental,GRI 303-5 / BRSR P6-E3,Provide total water consumption figure for ESRS E3-4.,kilolitres
+ESG-Q-0134,Environmental,GRI 303-3 / BRSR P6-E3,Provide total water withdrawal metric for ESRS E3-4.,kilolitres
+ESG-Q-0135,Environmental,GRI 306-3 / BRSR P6-E9,Provide total waste generated prior to recycling or recovery.,tonnes
+ESG-Q-0136,Environmental,GRI 306-4 / ESRS E5-5,Provide recycled waste volume for ESRS E5-5 circularity metrics.,tonnes
+ESG-Q-0137,Environmental,GHG Protocol / BRSR / IFRS S2,Provide the percentage of generated waste that was recycled or diverted.,tonnes CO2e
+ESG-Q-0138,Social,GRI 2-7 / BRSR Sec A-20,Provide total employee count used in emissions-per-employee intensity KPI.,employees
+ESG-Q-0139,Social,GRI 405-1 / ESRS S1-9,Provide gender representation metric across employees.,%
+ESG-Q-0140,Social,BRSR P3-E11 / GRI 403-9,Provide health & safety injury frequency metric.,rate
+ESG-Q-0141,Social,GRI 404-1 / BRSR P3-E8,Provide average or aggregate training hours per reporting cycle.,hours
+ESG-Q-0142,Governance,GRI 2-9 / ESRS 2 GOV-1,Provide governance oversight board independence %.,%
+ESG-Q-0143,Governance,BRSR P1-E4 / GRI 205-3,Provide anti-corruption incident count.,count
+ESG-Q-0144,Environmental,IFRS S2 / PCAF,Report unadjusted median gender pay gap percentage across global engineering bands.,tonnes CO2e
+ESG-Q-0145,Environmental,GHG Protocol Scope 1 / GRI 305-1,Specify annual Scope 1 greenhouse gas footprint across owned facilities.,tonnes CO2e
+ESG-Q-0146,Environmental,GHG Protocol Scope 2 Location / GRI 305-2,Report Scope 2 location-based figure required for GHG Protocol dual reporting.,tonnes CO2e
+ESG-Q-0147,Environmental,GHG Protocol Scope 2 Market / ESRS E1-6,Provide Scope 2 market-based indirect emissions under ESRS E1-6.,tonnes CO2e
+ESG-Q-0148,Environmental,GHG Protocol Scope 3 / IFRS S2-29,Provide Scope 3 greenhouse gas emissions for BRSR Leadership Indicator 2.,tonnes CO2e
+ESG-Q-0149,Environmental,GRI 302-1 / BRSR P6-E1,Disclose total electrical power consumption across reporting boundaries.,MWh
+ESG-Q-0150,Environmental,GRI 302-1 / ESRS E1-5,Disclose total energy from renewable sources under BRSR Principle 6.,MWh
+ESG-Q-0151,Environmental,GRI 303-5 / BRSR P6-E3,Disclose freshwater/total water consumed during the fiscal year.,kilolitres
+ESG-Q-0152,Environmental,GRI 303-3 / BRSR P6-E3,Disclose gross water withdrawal prior to recycling or discharge.,kilolitres
+ESG-Q-0153,Environmental,GRI 306-3 / BRSR P6-E9,Disclose total waste footprint during the reporting period.,tonnes
+ESG-Q-0154,Environmental,GRI 306-4 / ESRS E5-5,"Disclose total waste recovered, recycled, or composted in tonnes.",tonnes
+ESG-Q-0155,Environmental,GHG Protocol / BRSR / IFRS S2,"Disclose deterministic total GHG emissions calculated from Scope 1, 2, and 3.",tonnes CO2e
+ESG-Q-0156,Social,GRI 2-7 / BRSR Sec A-20,Disclose total headcount across operational regions.,employees
+ESG-Q-0157,Social,GRI 405-1 / ESRS S1-9,Disclose % women employees across total workforce.,%
+ESG-Q-0158,Social,BRSR P3-E11 / GRI 403-9,Disclose lost-time injury rate across manufacturing and offices.,rate
+ESG-Q-0159,Social,GRI 404-1 / BRSR P3-E8,Disclose workforce learning hours across the organization.,hours
+ESG-Q-0160,Governance,GRI 2-9 / ESRS 2 GOV-1,Disclose share of independent directors overseeing ESG strategy.,%
+ESG-Q-0161,Governance,BRSR P1-E4 / GRI 205-3,Disclose confirmed ethics & compliance breaches.,count
+ESG-Q-0162,Environmental,IFRS S2 / PCAF,Provide number of whistleblower retaliation claims substantiated by external ombudsman.,tonnes CO2e
+ESG-Q-0163,Environmental,GHG Protocol Scope 1 / GRI 305-1,Report direct emissions from owned or controlled sources (Scope 1).,tonnes CO2e
+ESG-Q-0164,Environmental,GHG Protocol Scope 2 Location / GRI 305-2,Provide location-based Scope 2 emissions under GRI 305-2(a).,tonnes CO2e
+ESG-Q-0165,Environmental,GHG Protocol Scope 2 Market / ESRS E1-6,Report market-based Scope 2 emissions for dual-reporting completeness.,tonnes CO2e
+ESG-Q-0166,Environmental,GHG Protocol Scope 3 / IFRS S2-29,Indicate annual Scope 3 emissions across upstream and downstream operations.,tonnes CO2e
+ESG-Q-0167,Environmental,GRI 302-1 / BRSR P6-E1,Report annual operational electricity demand in MWh.,MWh
+ESG-Q-0168,Environmental,GRI 302-1 / ESRS E1-5,"Report verified renewable electricity consumption (PPAs, I-RECs, rooftop solar).",MWh
+ESG-Q-0169,Environmental,GRI 303-5 / BRSR P6-E3,Report net water consumption in normalized kilolitres.,kilolitres
+ESG-Q-0170,Environmental,GRI 303-3 / BRSR P6-E3,Report annual water withdrawal in normalized kilolitres (m3).,kilolitres
+ESG-Q-0171,Environmental,GRI 306-3 / BRSR P6-E9,Report annual waste generation in metric tonnes.,tonnes
+ESG-Q-0172,Environmental,GRI 306-4 / ESRS E5-5,Report annual recycled waste tonnage in metric tonnes.,tonnes
+ESG-Q-0173,Environmental,GHG Protocol / BRSR / IFRS S2,Report consolidated GHG inventory total using location-based Scope 2.,tonnes CO2e
+ESG-Q-0174,Social,GRI 2-7 / BRSR Sec A-20,Report total workforce size at year-end.,employees
+ESG-Q-0175,Social,GRI 405-1 / ESRS S1-9,Report female participation rate in company workforce.,%
+ESG-Q-0176,Social,BRSR P3-E11 / GRI 403-9,Report annual occupational LTIFR safety score.,rate
+ESG-Q-0177,Social,GRI 404-1 / BRSR P3-E8,Report annual training hours investment.,hours
+ESG-Q-0178,Governance,GRI 2-9 / ESRS 2 GOV-1,Report Board independence percentage for IFRS S2 governance.,%
+ESG-Q-0179,Governance,BRSR P1-E4 / GRI 205-3,Report number of corruption or bribery incidents.,count
+ESG-Q-0180,Environmental,IFRS S2 / PCAF,Disclose climate Value-at-Risk (VaR) under NGFS Net Zero 2050 1.5C scenario.,tonnes CO2e
+ESG-Q-0181,Environmental,GHG Protocol Scope 1 / GRI 305-1,How many tonnes of CO2e were emitted directly via Scope 1 activities?,tonnes CO2e
+ESG-Q-0182,Environmental,GHG Protocol Scope 2 Location / GRI 305-2,Disclose indirect purchased energy emissions (Scope 2 location-based).,tonnes CO2e
+ESG-Q-0183,Environmental,GHG Protocol Scope 2 Market / ESRS E1-6,Specify contractual market-based Scope 2 GHG emissions.,tonnes CO2e
+ESG-Q-0184,Environmental,GHG Protocol Scope 3 / IFRS S2-29,Report total Scope 3 GHG inventory in tonnes CO2e.,tonnes CO2e
+ESG-Q-0185,Environmental,GRI 302-1 / BRSR P6-E1,What is the verified electricity consumption figure for the company?,MWh
+ESG-Q-0186,Environmental,GRI 302-1 / ESRS E1-5,What is the organization's annual renewable energy intake in MWh?,MWh
+ESG-Q-0187,Environmental,GRI 303-5 / BRSR P6-E3,What is the verified water consumption disclosure for the company?,kilolitres
+ESG-Q-0188,Environmental,GRI 303-3 / BRSR P6-E3,What is the company's reported water withdrawal figure?,kilolitres
+ESG-Q-0189,Environmental,GRI 306-3 / BRSR P6-E9,What is the verified waste generated figure for the organization?,tonnes
+ESG-Q-0190,Environmental,GRI 306-4 / ESRS E5-5,What is the company's reported recycled waste volume?,tonnes
+ESG-Q-0191,Environmental,GHG Protocol / BRSR / IFRS S2,Provide calculated renewable energy percentage share.,tonnes CO2e
+ESG-Q-0192,Social,GRI 2-7 / BRSR Sec A-20,What is the reported total employee headcount?,employees
+ESG-Q-0193,Social,GRI 405-1 / ESRS S1-9,What percentage of total employees are women?,%
+ESG-Q-0194,Social,BRSR P3-E11 / GRI 403-9,What is the reported LTIFR for the workforce?,rate
+ESG-Q-0195,Social,GRI 404-1 / BRSR P3-E8,What is the reported employee training hours figure?,hours
+ESG-Q-0196,Governance,GRI 2-9 / ESRS 2 GOV-1,What proportion of the Board is independent?,%
+ESG-Q-0197,Governance,BRSR P1-E4 / GRI 205-3,What is the count of confirmed anti-corruption violations?,count
+ESG-Q-0198,Environmental,IFRS S2 / PCAF,Report embodied carbon intensity (kgCO2e/m2) for newly constructed warehouse facilities.,tonnes CO2e
+ESG-Q-0199,Environmental,GHG Protocol Scope 1 / GRI 305-1,Provide absolute Scope 1 GHG inventory total for the fiscal year.,tonnes CO2e
+ESG-Q-0200,Environmental,GHG Protocol Scope 2 Location / GRI 305-2,State Scope 2 location-based GHG total in metric tonnes CO2e.,tonnes CO2e
+ESG-Q-0201,Environmental,GHG Protocol Scope 2 Market / ESRS E1-6,How many tonnes CO2e were reported under Scope 2 market-based accounting?,tonnes CO2e
+ESG-Q-0202,Environmental,GHG Protocol Scope 3 / IFRS S2-29,How much Scope 3 CO2e was reported across the corporate value chain?,tonnes CO2e
+ESG-Q-0203,Environmental,GRI 302-1 / BRSR P6-E1,Indicate electricity consumption used for renewable energy share calculation.,MWh
+ESG-Q-0204,Environmental,GRI 302-1 / ESRS E1-5,Indicate renewable energy consumption supporting Scope 2 decarbonization.,MWh
+ESG-Q-0205,Environmental,GRI 303-5 / BRSR P6-E3,Indicate water consumption across reporting boundaries.,kilolitres
+ESG-Q-0206,Environmental,GRI 303-3 / BRSR P6-E3,Indicate total water withdrawn for operational use.,kilolitres
+ESG-Q-0207,Environmental,GRI 306-3 / BRSR P6-E9,Indicate total waste produced across operations.,tonnes
+ESG-Q-0208,Environmental,GRI 306-4 / ESRS E5-5,Indicate waste sent for recycling or material recovery.,tonnes
+ESG-Q-0209,Environmental,GHG Protocol / BRSR / IFRS S2,State calculated waste diversion/recycling rate (%).,tonnes CO2e
+ESG-Q-0210,Social,GRI 2-7 / BRSR Sec A-20,Indicate full-time employee count for social sustainability reporting.,employees
+ESG-Q-0211,Social,GRI 405-1 / ESRS S1-9,Indicate workforce gender diversity percentage.,%
+ESG-Q-0212,Social,BRSR P3-E11 / GRI 403-9,Indicate lost time injury frequency rate in safety disclosures.,rate
+ESG-Q-0213,Social,GRI 404-1 / BRSR P3-E8,Indicate total employee learning hours.,hours
+ESG-Q-0214,Governance,GRI 2-9 / ESRS 2 GOV-1,Indicate board independence level (%).,%
+ESG-Q-0215,Governance,BRSR P1-E4 / GRI 205-3,Indicate substantiated ethics/bribery incidents.,count
+ESG-Q-0216,Environmental,IFRS S2 / PCAF,Provide percentage of critical minerals sourced from conflict-free RMI certified smelters.,tonnes CO2e
+ESG-Q-0217,Environmental,GHG Protocol Scope 1 / GRI 305-1,Disclose Scope 1 emissions subject to operational control boundary.,tonnes CO2e
+ESG-Q-0218,Environmental,GHG Protocol Scope 2 Location / GRI 305-2,Indicate annual Scope 2 emissions before contractual renewable adjustments.,tonnes CO2e
+ESG-Q-0219,Environmental,GHG Protocol Scope 2 Market / ESRS E1-6,State Scope 2 market-based emissions after accounting for zero-emission PPAs.,tonnes CO2e
+ESG-Q-0220,Environmental,GHG Protocol Scope 3 / IFRS S2-29,State Scope 3 emissions figure tracked under ESRS E1-6.,tonnes CO2e
+ESG-Q-0221,Environmental,GRI 302-1 / BRSR P6-E1,"State total electricity consumed across plants, offices, and data centers.",MWh
+ESG-Q-0222,Environmental,GRI 302-1 / ESRS E1-5,State total renewable energy volume reported in sustainability disclosures.,MWh
+ESG-Q-0223,Environmental,GRI 303-5 / BRSR P6-E3,State total water consumed in operations during the reporting year.,kilolitres
+ESG-Q-0224,Environmental,GRI 303-3 / BRSR P6-E3,State water withdrawal volume across plants and campuses.,kilolitres
+ESG-Q-0225,Environmental,GRI 306-3 / BRSR P6-E9,State total weight of waste generated in the fiscal year.,tonnes
+ESG-Q-0226,Environmental,GRI 306-4 / ESRS E5-5,State total recycled waste tonnage for the reporting period.,tonnes
+ESG-Q-0227,Environmental,GHG Protocol / BRSR / IFRS S2,Report total GHG emissions across all three scopes in tonnes CO2e.,tonnes CO2e
+ESG-Q-0228,Social,GRI 2-7 / BRSR Sec A-20,State total number of employees in the consolidated entity.,employees
+ESG-Q-0229,Social,GRI 405-1 / ESRS S1-9,State female representation percentage in annual ESG disclosure.,%
+ESG-Q-0230,Social,BRSR P3-E11 / GRI 403-9,State LTIFR safety rate for the fiscal year.,rate
+ESG-Q-0231,Social,GRI 404-1 / BRSR P3-E8,State training hours delivered to permanent workforce.,hours
+ESG-Q-0232,Governance,GRI 2-9 / ESRS 2 GOV-1,State percentage of non-executive independent directors.,%
+ESG-Q-0233,Governance,BRSR P1-E4 / GRI 205-3,State number of confirmed corruption cases.,count
+ESG-Q-0234,Environmental,IFRS S2 / PCAF,Disclose groundwater depletion index in high-water-stress basins using WRI Aqueduct 4.0.,tonnes CO2e
+ESG-Q-0235,Environmental,GHG Protocol Scope 1 / GRI 305-1,State Scope 1 emissions figure verified against source energy/fuel logs.,tonnes CO2e
+ESG-Q-0236,Environmental,GHG Protocol Scope 2 Location / GRI 305-2,Provide location-based Scope 2 emissions used in consolidated inventory.,tonnes CO2e
+ESG-Q-0237,Environmental,GHG Protocol Scope 2 Market / ESRS E1-6,Disclose market-based Scope 2 carbon footprint across operations.,tonnes CO2e
+ESG-Q-0238,Environmental,GHG Protocol Scope 3 / IFRS S2-29,Disclose Scope 3 indirect GHG emissions prior to supplier reductions.,tonnes CO2e
+ESG-Q-0239,Environmental,GRI 302-1 / BRSR P6-E1,Provide electricity usage disclosure for ESRS E1-5 energy mix.,MWh
+ESG-Q-0240,Environmental,GRI 302-1 / ESRS E1-5,Provide solar and wind energy consumption total for the period.,MWh
+ESG-Q-0241,Environmental,GRI 303-5 / BRSR P6-E3,Provide water usage figure for sustainability benchmarking.,kilolitres
+ESG-Q-0242,Environmental,GRI 303-3 / BRSR P6-E3,Provide total water intake disclosure for water stress assessment.,kilolitres
+ESG-Q-0243,Environmental,GRI 306-3 / BRSR P6-E9,Provide waste generated metric used to compute recycling rate.,tonnes
+ESG-Q-0244,Environmental,GRI 306-4 / ESRS E5-5,Provide recycled waste figure used in waste recycling rate calculation.,tonnes
+ESG-Q-0245,Environmental,GHG Protocol / BRSR / IFRS S2,What is the combined carbon footprint (Scopes 1+2+3)?,tonnes CO2e
+ESG-Q-0246,Social,GRI 2-7 / BRSR Sec A-20,Provide workforce headcount disclosure.,employees
+ESG-Q-0247,Social,GRI 405-1 / ESRS S1-9,Provide diversity ratio of women in total headcount.,%
+ESG-Q-0248,Social,BRSR P3-E11 / GRI 403-9,Provide workplace injury frequency rate.,rate
+ESG-Q-0249,Social,GRI 404-1 / BRSR P3-E8,Provide employee training hours metric.,hours
+ESG-Q-0250,Governance,GRI 2-9 / ESRS 2 GOV-1,Provide board independence metric.,%
+ESG-Q-0251,Governance,BRSR P1-E4 / GRI 205-3,Provide ethics complaints / anti-corruption incidents count.,count
+ESG-Q-0252,Environmental,IFRS S2 / PCAF,Report annual R&D capital expenditure allocated exclusively to green hydrogen pilots.,tonnes CO2e
+ESG-Q-0253,Environmental,GHG Protocol Scope 1 / GRI 305-1,What are the gross Scope 1 GHG emissions reported prior to offsets?,tonnes CO2e
+ESG-Q-0254,Environmental,GHG Protocol Scope 2 Location / GRI 305-2,Report Scope 2 location-based emissions for BRSR Principle 6.,tonnes CO2e
+ESG-Q-0255,Environmental,GHG Protocol Scope 2 Market / ESRS E1-6,Provide market-based Scope 2 figure used in total market-based GHG summation.,tonnes CO2e
+ESG-Q-0256,Environmental,GHG Protocol Scope 3 / IFRS S2-29,Provide Scope 3 value chain carbon total for CDP / investor questionnaire.,tonnes CO2e
+ESG-Q-0257,Environmental,GRI 302-1 / BRSR P6-E1,Report grid electricity consumption before on-site generation offsets.,MWh
+ESG-Q-0258,Environmental,GRI 302-1 / ESRS E1-5,Disclose renewable power usage across global or plant operations.,MWh
+ESG-Q-0259,Environmental,GRI 303-5 / BRSR P6-E3,Report water consumption metric for annual ESG questionnaire.,kilolitres
+ESG-Q-0260,Environmental,GRI 303-3 / BRSR P6-E3,Report water withdrawal volume in the reporting cycle.,kilolitres
+ESG-Q-0261,Environmental,GRI 306-3 / BRSR P6-E9,Report total non-hazardous and hazardous waste generated.,tonnes
+ESG-Q-0262,Environmental,GRI 306-4 / ESRS E5-5,Report total waste recycled across operations.,tonnes
+ESG-Q-0263,Environmental,GHG Protocol / BRSR / IFRS S2,Calculate total greenhouse gas footprint from verified scope disclosures.,tonnes CO2e
+ESG-Q-0264,Social,GRI 2-7 / BRSR Sec A-20,Report total permanent workforce figure.,employees
+ESG-Q-0265,Social,GRI 405-1 / ESRS S1-9,Report share of female talent in the company.,%
+ESG-Q-0266,Social,BRSR P3-E11 / GRI 403-9,Report occupational safety LTIFR.,rate
+ESG-Q-0267,Social,GRI 404-1 / BRSR P3-E8,Report total hours of employee training.,hours
+ESG-Q-0268,Governance,GRI 2-9 / ESRS 2 GOV-1,Report independent director share on Board.,%
+ESG-Q-0269,Governance,BRSR P1-E4 / GRI 205-3,Report anti-corruption breach count.,count
+ESG-Q-0270,Environmental,IFRS S2 / PCAF,Provide number of collective bargaining agreements renegotiated across European subsidiaries.,tonnes CO2e
+ESG-Q-0271,Environmental,GHG Protocol Scope 1 / GRI 305-1,Enter total Scope 1 direct emissions under ESRS E1-6.,tonnes CO2e
+ESG-Q-0272,Environmental,GHG Protocol Scope 2 Location / GRI 305-2,What is the facility/consolidated Scope 2 location-based GHG disclosure?,tonnes CO2e
+ESG-Q-0273,Environmental,GHG Protocol Scope 2 Market / ESRS E1-6,Report Scope 2 market-based emissions for ISSB IFRS S2.,tonnes CO2e
+ESG-Q-0274,Environmental,GHG Protocol Scope 3 / IFRS S2-29,What is the verified or reported Scope 3 emissions total?,tonnes CO2e
+ESG-Q-0275,Environmental,GRI 302-1 / BRSR P6-E1,Disclose total electricity purchased from utility providers.,MWh
+ESG-Q-0276,Environmental,GRI 302-1 / ESRS E1-5,Report renewable energy MWh included in IFRS S2 transition metrics.,MWh
+ESG-Q-0277,Environmental,GRI 303-5 / BRSR P6-E3,Disclose net water consumption across active facilities.,kilolitres
+ESG-Q-0278,Environmental,GRI 303-3 / BRSR P6-E3,Disclose total water withdrawn from municipal and natural sources.,kilolitres
+ESG-Q-0279,Environmental,GRI 306-3 / BRSR P6-E9,Disclose aggregate waste generation in tonnes.,tonnes
+ESG-Q-0280,Environmental,GRI 306-4 / ESRS E5-5,Disclose waste diverted from incineration/landfill in tonnes.,tonnes
+ESG-Q-0281,Environmental,GHG Protocol / BRSR / IFRS S2,Provide renewable energy share % derived from renewable and total electricity MWh.,tonnes CO2e
+ESG-Q-0282,Social,GRI 2-7 / BRSR Sec A-20,Disclose overall employee headcount.,employees
+ESG-Q-0283,Social,GRI 405-1 / ESRS S1-9,Disclose women in workforce (%) for social pillar assessment.,%
+ESG-Q-0284,Social,BRSR P3-E11 / GRI 403-9,Disclose employee LTIFR performance.,rate
+ESG-Q-0285,Social,GRI 404-1 / BRSR P3-E8,Disclose employee skill development hours.,hours
+ESG-Q-0286,Governance,GRI 2-9 / ESRS 2 GOV-1,Disclose board independence %.,%
+ESG-Q-0287,Governance,BRSR P1-E4 / GRI 205-3,Disclose confirmed corruption incidents.,count
+ESG-Q-0288,Environmental,IFRS S2 / PCAF,Disclose nitrogen oxide (NOx) and sulfur oxide (SOx) stack emissions in kilograms.,tonnes CO2e
+ESG-Q-0289,Environmental,GHG Protocol Scope 1 / GRI 305-1,Provide Scope 1 GHG total for inclusion in investor ESG rating response.,tonnes CO2e
+ESG-Q-0290,Environmental,GHG Protocol Scope 2 Location / GRI 305-2,Disclose Scope 2 emissions calculated from grid electricity MWh.,tonnes CO2e
+ESG-Q-0291,Environmental,GHG Protocol Scope 2 Market / ESRS E1-6,Indicate market-based indirect emissions from imported power/heat.,tonnes CO2e
+ESG-Q-0292,Environmental,GHG Protocol Scope 3 / IFRS S2-29,Specify Scope 3 emissions summed into total corporate GHG footprint.,tonnes CO2e
+ESG-Q-0293,Environmental,GRI 302-1 / BRSR P6-E1,Specify annual electricity consumption in normalized MWh.,MWh
+ESG-Q-0294,Environmental,GRI 302-1 / ESRS E1-5,Specify renewable energy consumed during the reporting cycle.,MWh
+ESG-Q-0295,Environmental,GRI 303-5 / BRSR P6-E3,Specify annual water consumption volume in m3 / kilolitres.,kilolitres
+ESG-Q-0296,Environmental,GRI 303-3 / BRSR P6-E3,Specify total water withdrawal figure in kilolitres.,kilolitres
+ESG-Q-0297,Environmental,GRI 306-3 / BRSR P6-E9,Specify annual waste generated across business units.,tonnes
+ESG-Q-0298,Environmental,GRI 306-4 / ESRS E5-5,Specify annual recycled waste weight in metric tonnes.,tonnes
+ESG-Q-0299,Environmental,GHG Protocol / BRSR / IFRS S2,Disclose waste recycling rate % derived from recycled vs generated waste.,tonnes CO2e
+ESG-Q-0300,Social,GRI 2-7 / BRSR Sec A-20,Specify total FTE / employees across operations.,employees
+ESG-Q-0301,Social,GRI 405-1 / ESRS S1-9,Specify female employee percentage.,%
+ESG-Q-0302,Social,BRSR P3-E11 / GRI 403-9,Specify lost time injury frequency metric.,rate
+ESG-Q-0303,Social,GRI 404-1 / BRSR P3-E8,Specify workforce training hours.,hours
+ESG-Q-0304,Governance,GRI 2-9 / ESRS 2 GOV-1,Specify Board independence percentage.,%
+ESG-Q-0305,Governance,BRSR P1-E4 / GRI 205-3,Specify anti-corruption incident count.,count
+ESG-Q-0306,Environmental,IFRS S2 / PCAF,Report Scope 3 Category 12 end-of-life treatment emissions for retired hardware.,tonnes CO2e
+ESG-Q-0307,Environmental,GHG Protocol Scope 1 / GRI 305-1,Specify Scope 1 direct CO2e emissions used for intensity denominator calculation.,tonnes CO2e
+ESG-Q-0308,Environmental,GHG Protocol Scope 2 Location / GRI 305-2,Provide verified Scope 2 location-based greenhouse gas total.,tonnes CO2e
+ESG-Q-0309,Environmental,GHG Protocol Scope 2 Market / ESRS E1-6,What is the market-based Scope 2 GHG metric for the reporting period?,tonnes CO2e
+ESG-Q-0310,Environmental,GHG Protocol Scope 3 / IFRS S2-29,Report Scope 3 GHG emissions for the annual reporting period.,tonnes CO2e
+ESG-Q-0311,Environmental,GRI 302-1 / BRSR P6-E1,How much electricity did the organization consume in the reporting year?,MWh
+ESG-Q-0312,Environmental,GRI 302-1 / ESRS E1-5,How much green/clean electricity did the company consume?,MWh
+ESG-Q-0313,Environmental,GRI 303-5 / BRSR P6-E3,How much water was consumed by company operations?,kilolitres
+ESG-Q-0314,Environmental,GRI 303-3 / BRSR P6-E3,How much water was withdrawn by the organization?,kilolitres
+ESG-Q-0315,Environmental,GRI 306-3 / BRSR P6-E9,How much waste was generated by the company?,tonnes
+ESG-Q-0316,Environmental,GRI 306-4 / ESRS E5-5,How much waste did the organization recycle?,tonnes
+ESG-Q-0317,Environmental,GHG Protocol / BRSR / IFRS S2,"Report aggregate Scope 1, 2, and 3 emissions total.",tonnes CO2e
+ESG-Q-0318,Social,GRI 2-7 / BRSR Sec A-20,How many employees does the organization employ?,employees
+ESG-Q-0319,Social,GRI 405-1 / ESRS S1-9,How high is female representation in the workforce?,%
+ESG-Q-0320,Social,BRSR P3-E11 / GRI 403-9,What is the company's safety LTIFR?,rate
+ESG-Q-0321,Social,GRI 404-1 / BRSR P3-E8,How many hours of training did employees complete?,hours
+ESG-Q-0322,Governance,GRI 2-9 / ESRS 2 GOV-1,How independent is the Board of Directors (%)?,%
+ESG-Q-0323,Governance,BRSR P1-E4 / GRI 205-3,How many bribery/corruption incidents occurred?,count
+ESG-Q-0324,Environmental,IFRS S2 / PCAF,Provide percentage of Tier-1 suppliers with validated SBTi near-term targets.,tonnes CO2e
+ESG-Q-0325,Governance / Value Chain,ESRS / IFRS S2,Disclose hazardous electronic waste exported across Basel Convention borders.,varies
+ESG-Q-0326,Governance / Value Chain,ESRS / IFRS S2,Report average supplier payment terms in days for micro and small enterprises (MSMEs).,varies
+ESG-Q-0327,Governance / Value Chain,ESRS / IFRS S2,Provide biodiversity net-gain acreage restored around mining or manufacturing sites.,varies
+ESG-Q-0328,Governance / Value Chain,ESRS / IFRS S2,Disclose Scope 1 fugitive refrigerant (HFC-134a / R-410A) leakages separately in kg.,varies
+ESG-Q-0329,Governance / Value Chain,ESRS / IFRS S2,Report percentage of fleet vehicles transitioned to zero-emission battery electric drivetrains.,varies
+ESG-Q-0330,Governance / Value Chain,ESRS / IFRS S2,Provide third-party ISO 14064-3 limited assurance fee paid during the fiscal year.,varies
+ESG-Q-0331,Governance / Value Chain,ESRS / IFRS S2,Disclose number of cyber-physical operational technology incidents affecting environmental controls.,varies
+ESG-Q-0332,Governance / Value Chain,ESRS / IFRS S2,Report annual spend on community climate resilience adaptation grants.,varies
+ESG-Q-0333,Governance / Value Chain,ESRS / IFRS S2,Provide lifecycle carbon footprint of flagship product SKU per functional unit.,varies
+ESG-Q-0334,Governance / Value Chain,ESRS / IFRS S2,Disclose proportion of taxonomy-aligned CapEx under EU Taxonomy Article 8.,varies
+ESG-Q-0335,Governance / Value Chain,ESRS / IFRS S2,Report total methane (CH4) flaring volumes across upstream assets.,varies
+ESG-Q-0336,Governance / Value Chain,ESRS / IFRS S2,Provide number of indigenous land consultation hearings held during site expansion.,varies
+ESG-Q-0337,Governance / Value Chain,ESRS / IFRS S2,Disclose percentage of revenue derived from circular product-as-a-service contracts.,varies
+ESG-Q-0338,Governance / Value Chain,ESRS / IFRS S2,Report total hazardous chemical substances of very high concern (SVHC) phased out.,varies
+ESG-Q-0339,Governance / Value Chain,ESRS / IFRS S2,Provide Scope 3 Category 4 upstream freight emissions split by maritime vs air mode.,varies
+ESG-Q-0340,Governance / Value Chain,ESRS / IFRS S2,Disclose board director attendance rate across dedicated ESG committee meetings.,varies
+ESG-Q-0341,Governance / Value Chain,ESRS / IFRS S2,Report number of human rights impact assessments completed in high-risk jurisdictions.,varies
+ESG-Q-0342,Governance / Value Chain,ESRS / IFRS S2,Provide water withdrawal intensity per million USD of operating revenue.,varies
+ESG-Q-0343,Governance / Value Chain,ESRS / IFRS S2,Disclose total verified carbon removal credits retired via direct air capture.,varies
+ESG-Q-0344,Governance / Value Chain,ESRS / IFRS S2,Report employee parental leave retention rate after 12 months.,varies
+ESG-Q-0345,Governance / Value Chain,ESRS / IFRS S2,Provide percentage of cloud workloads running in 24/7 carbon-free energy regions.,varies
+ESG-Q-0346,Governance / Value Chain,ESRS / IFRS S2,"Disclose total environmental fines and non-monetary sanctions exceeding $10,000.",varies
+ESG-Q-0347,Governance / Value Chain,ESRS / IFRS S2,Report Scope 3 Category 7 employee commuting mode split survey results.,varies
+ESG-Q-0348,Governance / Value Chain,ESRS / IFRS S2,Provide number of Tier-1 suppliers terminated due to child or forced labor findings.,varies
+ESG-Q-0349,Governance / Value Chain,ESRS / IFRS S2,Disclose annual thermal coal power procurement exposure in MWh.,varies
+ESG-Q-0350,Governance / Value Chain,ESRS / IFRS S2,Report percentage of packaging certified under FSC or PEFC chain-of-custody.,varies
+ESG-Q-0351,Governance / Value Chain,ESRS / IFRS S2,Provide average annual contractor safety training hours per worker.,varies
+ESG-Q-0352,Governance / Value Chain,ESRS / IFRS S2,Disclose net-zero transition plan interim 2030 target baseline year adjustments.,varies
+ESG-Q-0353,Governance / Value Chain,ESRS / IFRS S2,Report percentage of facilities certified under ISO 50001 energy management.,varies
+ESG-Q-0354,Governance / Value Chain,ESRS / IFRS S2,Provide total non-recycled landfill waste disposal cost in reporting currency.,varies
+ESG-Q-0355,Governance / Value Chain,ESRS / IFRS S2,Disclose board cyber and AI governance charter review dates.,varies
+ESG-Q-0356,Governance / Value Chain,ESRS / IFRS S2,Report Scope 3 Category 1 purchased capital goods emissions separately.,varies
+ESG-Q-0357,Governance / Value Chain,ESRS / IFRS S2,Provide number of workplace ergonomics audits conducted across distribution hubs.,varies
+ESG-Q-0358,Governance / Value Chain,ESRS / IFRS S2,Disclose aggregate renewable energy Power Purchase Agreement (PPA) contracted capacity in MW.,varies
+ESG-Q-0359,Governance / Value Chain,ESRS / IFRS S2,Report percentage of total debt linked to sustainability-linked loan KPIs.,varies
+ESG-Q-0360,Governance / Value Chain,ESRS / IFRS S2,Provide ozone-depleting substance (ODS) emissions in CFC-11 equivalents.,varies

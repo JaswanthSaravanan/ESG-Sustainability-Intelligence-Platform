@@ -1,0 +1,324 @@
+{
+  "version": "2026.1",
+  "indicators": [
+    {
+      "indicator_id": "ENV-ENERGY-001",
+      "indicator_name": "Electricity Consumption",
+      "category": "Energy",
+      "esg_pillar": "Environmental",
+      "expected_dimension": "energy",
+      "canonical_unit": "MWh",
+      "aliases": ["electricity consumption", "purchased electricity", "grid electricity", "total electricity consumed", "electricity used", "power consumption"],
+      "frameworks": {"BRSR": "Principle 6 - E1", "GRI": "GRI 302-1", "ESRS": "ESRS E1-5", "IFRS_S2": "IFRS S2-29", "GHG_PROTOCOL": "Scope 2 Activity"}
+    },
+    {
+      "indicator_id": "ENV-ENERGY-002",
+      "indicator_name": "Renewable Energy Consumption",
+      "category": "Energy",
+      "esg_pillar": "Environmental",
+      "expected_dimension": "energy",
+      "canonical_unit": "MWh",
+      "aliases": ["renewable energy consumption", "renewable electricity", "solar energy", "wind energy", "clean energy", "green power", "renewable energy"],
+      "frameworks": {"BRSR": "Principle 6 - E1", "GRI": "GRI 302-1", "ESRS": "ESRS E1-5", "IFRS_S2": "IFRS S2-29"}
+    },
+    {
+      "indicator_id": "ENV-ENERGY-003",
+      "indicator_name": "Total Energy Consumption",
+      "category": "Energy",
+      "esg_pillar": "Environmental",
+      "expected_dimension": "energy",
+      "canonical_unit": "MWh",
+      "aliases": ["total energy consumption", "energy consumption", "fuel and electricity consumption", "total energy consumed"],
+      "frameworks": {"BRSR": "Principle 6 - E1", "GRI": "GRI 302-1", "ESRS": "ESRS E1-5", "IFRS_S2": "IFRS S2-29"}
+    },
+    {
+      "indicator_id": "ENV-EMISSIONS-001",
+      "indicator_name": "Scope 1 Emissions",
+      "category": "Emissions",
+      "esg_pillar": "Environmental",
+      "expected_dimension": "emissions",
+      "canonical_unit": "tonnes CO2e",
+      "aliases": ["scope 1", "scope 1 emissions", "scope 1 ghg", "direct ghg emissions", "direct emissions"],
+      "frameworks": {"BRSR": "Principle 6 - E7", "GRI": "GRI 305-1", "ESRS": "ESRS E1-6", "IFRS_S2": "IFRS S2-29(a)(i)", "GHG_PROTOCOL": "Scope 1"}
+    },
+    {
+      "indicator_id": "ENV-EMISSIONS-002",
+      "indicator_name": "Scope 2 Emissions (Location-Based)",
+      "category": "Emissions",
+      "esg_pillar": "Environmental",
+      "expected_dimension": "emissions",
+      "canonical_unit": "tonnes CO2e",
+      "aliases": ["scope 2", "scope 2 location", "location-based scope 2", "scope 2 emissions", "indirect energy emissions"],
+      "frameworks": {"BRSR": "Principle 6 - E7", "GRI": "GRI 305-2", "ESRS": "ESRS E1-6", "IFRS_S2": "IFRS S2-29(a)(ii)", "GHG_PROTOCOL": "Scope 2 Location-Based"}
+    },
+    {
+      "indicator_id": "ENV-EMISSIONS-002M",
+      "indicator_name": "Scope 2 Emissions (Market-Based)",
+      "category": "Emissions",
+      "esg_pillar": "Environmental",
+      "expected_dimension": "emissions",
+      "canonical_unit": "tonnes CO2e",
+      "aliases": ["scope 2 market", "market-based scope 2", "scope 2 market-based", "market based emissions"],
+      "frameworks": {"BRSR": "Principle 6 - E7", "GRI": "GRI 305-2", "ESRS": "ESRS E1-6", "IFRS_S2": "IFRS S2-29(a)(ii)", "GHG_PROTOCOL": "Scope 2 Market-Based"}
+    },
+    {
+      "indicator_id": "ENV-EMISSIONS-003",
+      "indicator_name": "Scope 3 Emissions",
+      "category": "Emissions",
+      "esg_pillar": "Environmental",
+      "expected_dimension": "emissions",
+      "canonical_unit": "tonnes CO2e",
+      "aliases": ["scope 3", "scope 3 emissions", "value chain emissions", "indirect value chain ghg"],
+      "frameworks": {"BRSR": "Principle 6 - L2", "GRI": "GRI 305-3", "ESRS": "ESRS E1-6", "IFRS_S2": "IFRS S2-29(a)(iii)", "GHG_PROTOCOL": "Scope 3"}
+    },
+    {
+      "indicator_id": "ENV-EMISSIONS-004",
+      "indicator_name": "GHG Emissions Intensity",
+      "category": "Emissions",
+      "esg_pillar": "Environmental",
+      "expected_dimension": null,
+      "canonical_unit": "tCO2e / unit",
+      "aliases": ["ghg intensity", "emissions intensity", "carbon intensity", "scope 1 and 2 intensity"],
+      "frameworks": {"BRSR": "Principle 6 - E7", "GRI": "GRI 305-4", "ESRS": "ESRS E1-6", "IFRS_S2": "IFRS S2-29"}
+    },
+    {
+      "indicator_id": "ENV-WATER-001",
+      "indicator_name": "Water Consumption",
+      "category": "Water",
+      "esg_pillar": "Environmental",
+      "expected_dimension": "water",
+      "canonical_unit": "kilolitres",
+      "aliases": ["water consumption", "total water consumed", "water usage", "net water consumption"],
+      "frameworks": {"BRSR": "Principle 6 - E3", "GRI": "GRI 303-5", "ESRS": "ESRS E3-4", "IFRS_S2": "N/A"}
+    },
+    {
+      "indicator_id": "ENV-WATER-002",
+      "indicator_name": "Water Withdrawal",
+      "category": "Water",
+      "esg_pillar": "Environmental",
+      "expected_dimension": "water",
+      "canonical_unit": "kilolitres",
+      "aliases": ["water withdrawal", "total water withdrawn", "freshwater withdrawal", "water intake"],
+      "frameworks": {"BRSR": "Principle 6 - E3", "GRI": "GRI 303-3", "ESRS": "ESRS E3-4"}
+    },
+    {
+      "indicator_id": "ENV-WATER-003",
+      "indicator_name": "Water Recycled / Reused",
+      "category": "Water",
+      "esg_pillar": "Environmental",
+      "expected_dimension": "water",
+      "canonical_unit": "kilolitres",
+      "aliases": ["water recycled", "recycled water", "water reused", "reclaimed water"],
+      "frameworks": {"BRSR": "Principle 6 - E4", "GRI": "GRI 303-3", "ESRS": "ESRS E3-4"}
+    },
+    {
+      "indicator_id": "ENV-WASTE-001",
+      "indicator_name": "Waste Generated",
+      "category": "Waste",
+      "esg_pillar": "Environmental",
+      "expected_dimension": "mass",
+      "canonical_unit": "tonnes",
+      "aliases": ["waste generated", "total waste generated", "waste generation", "solid waste", "hazardous waste"],
+      "frameworks": {"BRSR": "Principle 6 - E9", "GRI": "GRI 306-3", "ESRS": "ESRS E5-5"}
+    },
+    {
+      "indicator_id": "ENV-WASTE-002",
+      "indicator_name": "Recycled Waste",
+      "category": "Waste",
+      "esg_pillar": "Environmental",
+      "expected_dimension": "mass",
+      "canonical_unit": "tonnes",
+      "aliases": ["recycled waste", "waste recycled", "waste diverted from disposal", "waste recovered"],
+      "frameworks": {"BRSR": "Principle 6 - E9", "GRI": "GRI 306-4", "ESRS": "ESRS E5-5"}
+    },
+    {
+      "indicator_id": "SOC-WORKFORCE-001",
+      "indicator_name": "Total Workforce / Employees",
+      "category": "Workforce",
+      "esg_pillar": "Social",
+      "expected_dimension": "headcount",
+      "canonical_unit": "employees",
+      "aliases": ["total employees", "headcount", "workforce", "permanent employees", "full-time employees", "fte"],
+      "frameworks": {"BRSR": "Section A - 20", "GRI": "GRI 2-7", "ESRS": "ESRS S1-6"}
+    },
+    {
+      "indicator_id": "SOC-DIVERSITY-001",
+      "indicator_name": "Women in Workforce (%)",
+      "category": "Diversity",
+      "esg_pillar": "Social",
+      "expected_dimension": "percent",
+      "canonical_unit": "%",
+      "aliases": ["women employees", "female representation", "gender diversity", "women in workforce", "female workforce"],
+      "frameworks": {"BRSR": "Section A - 20", "GRI": "GRI 405-1", "ESRS": "ESRS S1-9"}
+    },
+    {
+      "indicator_id": "SOC-SAFETY-001",
+      "indicator_name": "Lost Time Injury Frequency Rate (LTIFR)",
+      "category": "Safety",
+      "esg_pillar": "Social",
+      "expected_dimension": null,
+      "canonical_unit": "rate",
+      "aliases": ["ltifr", "lost time injury", "injury frequency rate", "workplace fatalities", "safety incidents", "recordable injury"],
+      "frameworks": {"BRSR": "Principle 3 - E11", "GRI": "GRI 403-9", "ESRS": "ESRS S1-14"}
+    },
+    {
+      "indicator_id": "SOC-TRAINING-001",
+      "indicator_name": "Employee Training Hours",
+      "category": "Training",
+      "esg_pillar": "Social",
+      "expected_dimension": "time",
+      "canonical_unit": "hours",
+      "aliases": ["training hours", "learning hours", "employee training", "upskilling hours"],
+      "frameworks": {"BRSR": "Principle 3 - E8", "GRI": "GRI 404-1", "ESRS": "ESRS S1-13"}
+    },
+    {
+      "indicator_id": "GOV-BOARD-001",
+      "indicator_name": "Board Independence (%)",
+      "category": "Governance",
+      "esg_pillar": "Governance",
+      "expected_dimension": "percent",
+      "canonical_unit": "%",
+      "aliases": ["independent directors", "board independence", "board diversity", "esg committee", "sustainability governance"],
+      "frameworks": {"BRSR": "Section B", "GRI": "GRI 2-9", "ESRS": "ESRS 2 GOV-1", "IFRS_S2": "IFRS S2-6"}
+    },
+    {
+      "indicator_id": "GOV-ETHICS-001",
+      "indicator_name": "Anti-Corruption & Ethics Incidents",
+      "category": "Governance",
+      "esg_pillar": "Governance",
+      "expected_dimension": null,
+      "canonical_unit": "count",
+      "aliases": ["anti-corruption", "bribery", "whistleblower", "ethics complaints", "code of conduct", "data privacy breaches"],
+      "frameworks": {"BRSR": "Principle 1 - E4", "GRI": "GRI 205-3", "ESRS": "ESRS G1-4"}
+    }
+  ],
+  "compliance_rules": [
+    {
+      "framework": "GHG Protocol",
+      "disclosure_code": "GHG-S1",
+      "disclosure_name": "Scope 1 Direct GHG Emissions",
+      "indicator_id": "ENV-EMISSIONS-001",
+      "esg_pillar": "Environmental",
+      "material_topic": "climate",
+      "mandatory": true,
+      "requires_unit": true,
+      "requires_actual_or_verified": false,
+      "applicable_jurisdictions": ["ALL"]
+    },
+    {
+      "framework": "GHG Protocol",
+      "disclosure_code": "GHG-S2-DUAL",
+      "disclosure_name": "Scope 2 Indirect Emissions (Location & Market-Based)",
+      "indicator_id": "ENV-EMISSIONS-002",
+      "secondary_indicator_id": "ENV-EMISSIONS-002M",
+      "esg_pillar": "Environmental",
+      "material_topic": "climate",
+      "mandatory": true,
+      "requires_unit": true,
+      "requires_dual_scope2": true,
+      "applicable_jurisdictions": ["ALL"]
+    },
+    {
+      "framework": "IFRS S1/S2",
+      "disclosure_code": "IFRS-S2-29",
+      "disclosure_name": "Scope 1, 2, 3 Absolute GHG & Intensity Metrics",
+      "indicator_id": "ENV-EMISSIONS-003",
+      "esg_pillar": "Environmental",
+      "material_topic": "climate",
+      "mandatory": true,
+      "requires_unit": true,
+      "applicable_jurisdictions": ["ALL"]
+    },
+    {
+      "framework": "BRSR",
+      "disclosure_code": "BRSR-P6-E1",
+      "disclosure_name": "Total & Renewable Energy Consumption",
+      "indicator_id": "ENV-ENERGY-001",
+      "esg_pillar": "Environmental",
+      "material_topic": "energy",
+      "mandatory": true,
+      "requires_unit": true,
+      "applicable_jurisdictions": ["India", "ALL"],
+      "requires_listed": true
+    },
+    {
+      "framework": "BRSR",
+      "disclosure_code": "BRSR-P6-E3",
+      "disclosure_name": "Water Withdrawal and Consumption",
+      "indicator_id": "ENV-WATER-001",
+      "esg_pillar": "Environmental",
+      "material_topic": "water",
+      "mandatory": true,
+      "requires_unit": true,
+      "applicable_jurisdictions": ["India", "ALL"],
+      "requires_listed": true
+    },
+    {
+      "framework": "GRI",
+      "disclosure_code": "GRI-306-3",
+      "disclosure_name": "Waste Generated & Recycled",
+      "indicator_id": "ENV-WASTE-001",
+      "esg_pillar": "Environmental",
+      "material_topic": "waste",
+      "mandatory": true,
+      "requires_unit": true,
+      "applicable_jurisdictions": ["ALL"]
+    },
+    {
+      "framework": "GRI",
+      "disclosure_code": "GRI-405-1",
+      "disclosure_name": "Diversity of Governance Bodies & Employees",
+      "indicator_id": "SOC-DIVERSITY-001",
+      "esg_pillar": "Social",
+      "material_topic": "workforce_diversity",
+      "mandatory": true,
+      "requires_unit": false,
+      "applicable_jurisdictions": ["ALL"]
+    },
+    {
+      "framework": "BRSR",
+      "disclosure_code": "BRSR-P3-E11",
+      "disclosure_name": "Occupational Health & Safety (LTIFR)",
+      "indicator_id": "SOC-SAFETY-001",
+      "esg_pillar": "Social",
+      "material_topic": "safety",
+      "mandatory": true,
+      "requires_unit": false,
+      "applicable_jurisdictions": ["India", "ALL"],
+      "requires_listed": true
+    },
+    {
+      "framework": "ESRS",
+      "disclosure_code": "ESRS-E1-5",
+      "disclosure_name": "Energy Consumption & Mix (EU CSRD)",
+      "indicator_id": "ENV-ENERGY-002",
+      "esg_pillar": "Environmental",
+      "material_topic": "energy",
+      "mandatory": true,
+      "requires_unit": true,
+      "applicable_jurisdictions": ["EU", "Global"]
+    },
+    {
+      "framework": "ESRS",
+      "disclosure_code": "ESRS-G1-4",
+      "disclosure_name": "Confirmed Incidents of Corruption or Bribery",
+      "indicator_id": "GOV-ETHICS-001",
+      "esg_pillar": "Governance",
+      "material_topic": "governance_ethics",
+      "mandatory": true,
+      "requires_unit": false,
+      "applicable_jurisdictions": ["EU", "Global"]
+    },
+    {
+      "framework": "IFRS S1/S2",
+      "disclosure_code": "IFRS-S2-6",
+      "disclosure_name": "Climate Governance & Board Oversight",
+      "indicator_id": "GOV-BOARD-001",
+      "esg_pillar": "Governance",
+      "material_topic": "governance_ethics",
+      "mandatory": true,
+      "requires_unit": false,
+      "applicable_jurisdictions": ["ALL"]
+    }
+  ]
+}

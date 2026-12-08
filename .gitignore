@@ -1,0 +1,23 @@
+# Python & Virtual Environments
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Secrets & Environment
+.env
+.env.local
+
+# Runtime SQLite & Uploaded User Files
+database/*.db
+database/*.db-journal
+data/documents/uploads/
+data/documents/public/microsoft_2025_sustainability_report.pdf
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

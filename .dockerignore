@@ -1,0 +1,12 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+database/*.db
+database/*.db-journal
+data/documents/uploads/
+.pytest_cache/
+.git/
+*.log
+data/documents/public/microsoft_2025_sustainability_report.pdf

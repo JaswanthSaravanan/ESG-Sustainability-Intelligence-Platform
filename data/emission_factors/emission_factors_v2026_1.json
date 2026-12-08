@@ -1,0 +1,97 @@
+{
+  "version": "2026.1",
+  "effective_date": "2026-01-01",
+  "description": "Versioned, referenced ESG GHG emission factors and GWP values for deterministic Scope 1, Scope 2 (location & market), Scope 3, and intensity KPI calculations.",
+  "gwp_standard": {
+    "name": "IPCC AR6 100-year GWP",
+    "reference": "IPCC Sixth Assessment Report (AR6), WG1 Chapter 7, Table 7.15",
+    "values": {
+      "CO2": 1,
+      "CH4": 27.9,
+      "N2O": 273
+    }
+  },
+  "scope_1_stationary_and_mobile": {
+    "natural_gas_mwh": {
+      "factor": 0.1825,
+      "unit": "tonnes CO2e / MWh",
+      "source": "UK DESNZ / DEFRA 2024 GHG Conversion Factors (Natural gas gross CV)"
+    },
+    "natural_gas_m3": {
+      "factor": 0.00202,
+      "unit": "tonnes CO2e / m3",
+      "source": "UK DESNZ / DEFRA 2024 GHG Conversion Factors"
+    },
+    "diesel_litre": {
+      "factor": 0.002512,
+      "unit": "tonnes CO2e / litre",
+      "source": "UK DESNZ / DEFRA 2024 GHG Conversion Factors (Average biofuel blend diesel)"
+    },
+    "petrol_litre": {
+      "factor": 0.002104,
+      "unit": "tonnes CO2e / litre",
+      "source": "UK DESNZ / DEFRA 2024 GHG Conversion Factors (Average biofuel blend petrol)"
+    },
+    "coal_tonne": {
+      "factor": 2.4114,
+      "unit": "tonnes CO2e / tonne",
+      "source": "EPA Emission Factors for Greenhouse Gas Inventories 2024 (Industrial Coal)"
+    }
+  },
+  "scope_2_location_based_grid": {
+    "india": {
+      "factor": 0.727,
+      "unit": "tonnes CO2e / MWh",
+      "source": "Central Electricity Authority (CEA), India - CO2 Baseline Database Version 20.0 (2024)"
+    },
+    "us_average": {
+      "factor": 0.373,
+      "unit": "tonnes CO2e / MWh",
+      "source": "US EPA eGRID 2023 Summary Tables (published 2025)"
+    },
+    "uk": {
+      "factor": 0.20705,
+      "unit": "tonnes CO2e / MWh",
+      "source": "UK DESNZ / DEFRA 2024 Electricity Generation Factor"
+    },
+    "eu_average": {
+      "factor": 0.242,
+      "unit": "tonnes CO2e / MWh",
+      "source": "European Environment Agency (EEA) 2024 Greenhouse Gas Emission Intensity of Electricity"
+    },
+    "global_default": {
+      "factor": 0.436,
+      "unit": "tonnes CO2e / MWh",
+      "source": "IEA Emissions Factors 2024 Global Weighted Average"
+    }
+  },
+  "scope_2_market_based": {
+    "renewable_ppa_or_rec": {
+      "factor": 0.0,
+      "unit": "tonnes CO2e / MWh",
+      "source": "GHG Protocol Scope 2 Guidance (Contractual Instruments: RECs / PPAs)"
+    },
+    "residual_mix_default": {
+      "factor": 0.48,
+      "unit": "tonnes CO2e / MWh",
+      "source": "GHG Protocol Scope 2 Guidance Default Residual Mix Proxy"
+    }
+  },
+  "scope_3_spend_and_activity": {
+    "business_travel_air_pkm": {
+      "factor": 0.000158,
+      "unit": "tonnes CO2e / passenger-km",
+      "source": "UK DESNZ / DEFRA 2024 Long-haul / Average Economy Business Travel"
+    },
+    "water_supply_kl": {
+      "factor": 0.000177,
+      "unit": "tonnes CO2e / kilolitre",
+      "source": "UK DESNZ / DEFRA 2024 Water Supply Factor"
+    },
+    "landfill_waste_tonne": {
+      "factor": 0.467,
+      "unit": "tonnes CO2e / tonne",
+      "source": "UK DESNZ / DEFRA 2024 Commercial & Industrial Waste to Landfill"
+    }
+  }
+}

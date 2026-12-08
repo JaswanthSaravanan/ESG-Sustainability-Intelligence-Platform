@@ -1,0 +1,2882 @@
+[
+  {
+    "Item_Ref": "ESG-Q-0001",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol Scope 1 / GRI 305-1",
+    "Disclosure_Prompt": "What were the organization's total Scope 1 direct greenhouse gas emissions during the reporting year?",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "ENV-EMISSIONS-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0002",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol Scope 2 Location / GRI 305-2",
+    "Disclosure_Prompt": "What are the organization's Scope 2 location-based indirect GHG emissions?",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "ENV-EMISSIONS-002"
+  },
+  {
+    "Item_Ref": "ESG-Q-0003",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol Scope 2 Market / ESRS E1-6",
+    "Disclosure_Prompt": "What are the organization's Scope 2 market-based indirect GHG emissions?",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "ENV-EMISSIONS-002M"
+  },
+  {
+    "Item_Ref": "ESG-Q-0004",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol Scope 3 / IFRS S2-29",
+    "Disclosure_Prompt": "What were the organization's total Scope 3 value chain GHG emissions?",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "ENV-EMISSIONS-003"
+  },
+  {
+    "Item_Ref": "ESG-Q-0005",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 302-1 / BRSR P6-E1",
+    "Disclosure_Prompt": "What was total electricity consumption across operations during the reporting year?",
+    "Target_UOM": "MWh",
+    "Expected_Indicator_GT": "ENV-ENERGY-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0006",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 302-1 / ESRS E1-5",
+    "Disclosure_Prompt": "What was the total renewable energy consumption during the reporting year?",
+    "Target_UOM": "MWh",
+    "Expected_Indicator_GT": "ENV-ENERGY-002"
+  },
+  {
+    "Item_Ref": "ESG-Q-0007",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 303-5 / BRSR P6-E3",
+    "Disclosure_Prompt": "What was the organization's total net water consumption during the reporting year?",
+    "Target_UOM": "kilolitres",
+    "Expected_Indicator_GT": "ENV-WATER-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0008",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 303-3 / BRSR P6-E3",
+    "Disclosure_Prompt": "What was total water withdrawal across all sources during the reporting year?",
+    "Target_UOM": "kilolitres",
+    "Expected_Indicator_GT": "ENV-WATER-002"
+  },
+  {
+    "Item_Ref": "ESG-Q-0009",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 306-3 / BRSR P6-E9",
+    "Disclosure_Prompt": "What was the total weight of waste generated during the reporting year?",
+    "Target_UOM": "tonnes",
+    "Expected_Indicator_GT": "ENV-WASTE-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0010",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 306-4 / ESRS E5-5",
+    "Disclosure_Prompt": "What was the total weight of waste recycled or diverted from disposal?",
+    "Target_UOM": "tonnes",
+    "Expected_Indicator_GT": "ENV-WASTE-002"
+  },
+  {
+    "Item_Ref": "ESG-Q-0011",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol / BRSR / IFRS S2",
+    "Disclosure_Prompt": "What are the total combined Scope 1, Scope 2, and Scope 3 emissions (location-based)?",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "CALC-KPI"
+  },
+  {
+    "Item_Ref": "ESG-Q-0012",
+    "ESG_Domain": "Social",
+    "Standard_Tag": "GRI 2-7 / BRSR Sec A-20",
+    "Disclosure_Prompt": "What is the total number of permanent/full-time employees in the workforce?",
+    "Target_UOM": "employees",
+    "Expected_Indicator_GT": "SOC-WORKFORCE-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0013",
+    "ESG_Domain": "Social",
+    "Standard_Tag": "GRI 405-1 / ESRS S1-9",
+    "Disclosure_Prompt": "What percentage of the total workforce identifies as women?",
+    "Target_UOM": "%",
+    "Expected_Indicator_GT": "SOC-DIVERSITY-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0014",
+    "ESG_Domain": "Social",
+    "Standard_Tag": "BRSR P3-E11 / GRI 403-9",
+    "Disclosure_Prompt": "What is the Lost Time Injury Frequency Rate (LTIFR) for employees?",
+    "Target_UOM": "rate",
+    "Expected_Indicator_GT": "SOC-SAFETY-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0015",
+    "ESG_Domain": "Social",
+    "Standard_Tag": "GRI 404-1 / BRSR P3-E8",
+    "Disclosure_Prompt": "What were the total or average employee training hours during the reporting year?",
+    "Target_UOM": "hours",
+    "Expected_Indicator_GT": "SOC-TRAINING-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0016",
+    "ESG_Domain": "Governance",
+    "Standard_Tag": "GRI 2-9 / ESRS 2 GOV-1",
+    "Disclosure_Prompt": "What percentage of the Board of Directors consists of independent directors?",
+    "Target_UOM": "%",
+    "Expected_Indicator_GT": "GOV-BOARD-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0017",
+    "ESG_Domain": "Governance",
+    "Standard_Tag": "BRSR P1-E4 / GRI 205-3",
+    "Disclosure_Prompt": "How many confirmed incidents of corruption, bribery, or ethics violations occurred?",
+    "Target_UOM": "count",
+    "Expected_Indicator_GT": "GOV-ETHICS-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0018",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "IFRS S2 / PCAF",
+    "Disclosure_Prompt": "Disclose financed emissions (Scope 3 Category 15) across corporate investment portfolios.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "MISSING-SCOPE3-CAT15"
+  },
+  {
+    "Item_Ref": "ESG-Q-0019",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol Scope 1 / GRI 305-1",
+    "Disclosure_Prompt": "Provide total direct (Scope 1) GHG emissions from stationary and mobile fuel combustion.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "ENV-EMISSIONS-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0020",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol Scope 2 Location / GRI 305-2",
+    "Disclosure_Prompt": "Disclose Scope 2 emissions calculated using grid-average location-based emission factors.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "ENV-EMISSIONS-002"
+  },
+  {
+    "Item_Ref": "ESG-Q-0021",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol Scope 2 Market / ESRS E1-6",
+    "Disclosure_Prompt": "Disclose Scope 2 emissions calculated using contractual instruments (RECs, PPAs, supplier factors).",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "ENV-EMISSIONS-002M"
+  },
+  {
+    "Item_Ref": "ESG-Q-0022",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol Scope 3 / IFRS S2-29",
+    "Disclosure_Prompt": "Disclose indirect upstream and downstream Scope 3 carbon emissions.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "ENV-EMISSIONS-003"
+  },
+  {
+    "Item_Ref": "ESG-Q-0023",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 302-1 / BRSR P6-E1",
+    "Disclosure_Prompt": "Provide total purchased electricity consumed in MWh (or normalized energy units).",
+    "Target_UOM": "MWh",
+    "Expected_Indicator_GT": "ENV-ENERGY-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0024",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 302-1 / ESRS E1-5",
+    "Disclosure_Prompt": "Disclose total energy consumed from solar, wind, hydro, and other renewable sources.",
+    "Target_UOM": "MWh",
+    "Expected_Indicator_GT": "ENV-ENERGY-002"
+  },
+  {
+    "Item_Ref": "ESG-Q-0025",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 303-5 / BRSR P6-E3",
+    "Disclosure_Prompt": "Disclose total water consumed across operations in kilolitres or cubic meters.",
+    "Target_UOM": "kilolitres",
+    "Expected_Indicator_GT": "ENV-WATER-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0026",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 303-3 / BRSR P6-E3",
+    "Disclosure_Prompt": "Disclose total water withdrawn (municipal, groundwater, surface) in kilolitres.",
+    "Target_UOM": "kilolitres",
+    "Expected_Indicator_GT": "ENV-WATER-002"
+  },
+  {
+    "Item_Ref": "ESG-Q-0027",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 306-3 / BRSR P6-E9",
+    "Disclosure_Prompt": "Disclose total solid and hazardous waste generated in metric tonnes.",
+    "Target_UOM": "tonnes",
+    "Expected_Indicator_GT": "ENV-WASTE-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0028",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 306-4 / ESRS E5-5",
+    "Disclosure_Prompt": "Disclose total recycled and recovered waste in metric tonnes.",
+    "Target_UOM": "tonnes",
+    "Expected_Indicator_GT": "ENV-WASTE-002"
+  },
+  {
+    "Item_Ref": "ESG-Q-0029",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol / BRSR / IFRS S2",
+    "Disclosure_Prompt": "Provide total gross greenhouse gas emissions across Scopes 1, 2, and 3.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "CALC-KPI"
+  },
+  {
+    "Item_Ref": "ESG-Q-0030",
+    "ESG_Domain": "Social",
+    "Standard_Tag": "GRI 2-7 / BRSR Sec A-20",
+    "Disclosure_Prompt": "Disclose total employee headcount as of the end of the reporting year.",
+    "Target_UOM": "employees",
+    "Expected_Indicator_GT": "SOC-WORKFORCE-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0031",
+    "ESG_Domain": "Social",
+    "Standard_Tag": "GRI 405-1 / ESRS S1-9",
+    "Disclosure_Prompt": "Disclose women representation (%) across employees under GRI 405-1.",
+    "Target_UOM": "%",
+    "Expected_Indicator_GT": "SOC-DIVERSITY-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0032",
+    "ESG_Domain": "Social",
+    "Standard_Tag": "BRSR P3-E11 / GRI 403-9",
+    "Disclosure_Prompt": "Disclose workplace Lost Time Injury Frequency Rate under GRI 403-9.",
+    "Target_UOM": "rate",
+    "Expected_Indicator_GT": "SOC-SAFETY-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0033",
+    "ESG_Domain": "Social",
+    "Standard_Tag": "GRI 404-1 / BRSR P3-E8",
+    "Disclosure_Prompt": "Disclose total learning and upskilling hours delivered under GRI 404-1.",
+    "Target_UOM": "hours",
+    "Expected_Indicator_GT": "SOC-TRAINING-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0034",
+    "ESG_Domain": "Governance",
+    "Standard_Tag": "GRI 2-9 / ESRS 2 GOV-1",
+    "Disclosure_Prompt": "Disclose board independence percentage under GRI 2-9.",
+    "Target_UOM": "%",
+    "Expected_Indicator_GT": "GOV-BOARD-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0035",
+    "ESG_Domain": "Governance",
+    "Standard_Tag": "BRSR P1-E4 / GRI 205-3",
+    "Disclosure_Prompt": "Disclose number of confirmed anti-corruption or bribery incidents under GRI 205-3.",
+    "Target_UOM": "count",
+    "Expected_Indicator_GT": "GOV-ETHICS-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0036",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "IFRS S2 / PCAF",
+    "Disclosure_Prompt": "Provide internal carbon price per tonne CO2e applied to capital expenditure decisions.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "MISSING-SCOPE3-CAT15"
+  },
+  {
+    "Item_Ref": "ESG-Q-0037",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol Scope 1 / GRI 305-1",
+    "Disclosure_Prompt": "Disclose absolute Scope 1 CO2e emissions across operational boundaries.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "ENV-EMISSIONS-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0038",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol Scope 2 Location / GRI 305-2",
+    "Disclosure_Prompt": "Provide indirect emissions from purchased electricity under the location-based method.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "ENV-EMISSIONS-002"
+  },
+  {
+    "Item_Ref": "ESG-Q-0039",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol Scope 2 Market / ESRS E1-6",
+    "Disclosure_Prompt": "Provide Scope 2 market-based CO2e emissions after renewable electricity procurement.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "ENV-EMISSIONS-002M"
+  },
+  {
+    "Item_Ref": "ESG-Q-0040",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol Scope 3 / IFRS S2-29",
+    "Disclosure_Prompt": "Provide total Scope 3 emissions in metric tonnes CO2e.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "ENV-EMISSIONS-003"
+  },
+  {
+    "Item_Ref": "ESG-Q-0041",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 302-1 / BRSR P6-E1",
+    "Disclosure_Prompt": "Disclose grid and purchased electricity usage across facilities.",
+    "Target_UOM": "MWh",
+    "Expected_Indicator_GT": "ENV-ENERGY-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0042",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 302-1 / ESRS E1-5",
+    "Disclosure_Prompt": "Provide renewable electricity and clean energy consumption in MWh.",
+    "Target_UOM": "MWh",
+    "Expected_Indicator_GT": "ENV-ENERGY-002"
+  },
+  {
+    "Item_Ref": "ESG-Q-0043",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 303-5 / BRSR P6-E3",
+    "Disclosure_Prompt": "Provide net water consumption (withdrawal minus discharge) under GRI 303-5.",
+    "Target_UOM": "kilolitres",
+    "Expected_Indicator_GT": "ENV-WATER-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0044",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 303-3 / BRSR P6-E3",
+    "Disclosure_Prompt": "Provide total water intake/withdrawal under GRI 303-3.",
+    "Target_UOM": "kilolitres",
+    "Expected_Indicator_GT": "ENV-WATER-002"
+  },
+  {
+    "Item_Ref": "ESG-Q-0045",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 306-3 / BRSR P6-E9",
+    "Disclosure_Prompt": "Provide total waste generation figure under GRI 306-3.",
+    "Target_UOM": "tonnes",
+    "Expected_Indicator_GT": "ENV-WASTE-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0046",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 306-4 / ESRS E5-5",
+    "Disclosure_Prompt": "Provide waste diverted from landfill via recycling under GRI 306-4.",
+    "Target_UOM": "tonnes",
+    "Expected_Indicator_GT": "ENV-WASTE-002"
+  },
+  {
+    "Item_Ref": "ESG-Q-0047",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol / BRSR / IFRS S2",
+    "Disclosure_Prompt": "Report total carbon footprint summing direct and indirect value-chain emissions.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "CALC-KPI"
+  },
+  {
+    "Item_Ref": "ESG-Q-0048",
+    "ESG_Domain": "Social",
+    "Standard_Tag": "GRI 2-7 / BRSR Sec A-20",
+    "Disclosure_Prompt": "Provide total workforce size under GRI 2-7.",
+    "Target_UOM": "employees",
+    "Expected_Indicator_GT": "SOC-WORKFORCE-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0049",
+    "ESG_Domain": "Social",
+    "Standard_Tag": "GRI 405-1 / ESRS S1-9",
+    "Disclosure_Prompt": "Provide gender diversity percentage (female share of workforce).",
+    "Target_UOM": "%",
+    "Expected_Indicator_GT": "SOC-DIVERSITY-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0050",
+    "ESG_Domain": "Social",
+    "Standard_Tag": "BRSR P3-E11 / GRI 403-9",
+    "Disclosure_Prompt": "Provide occupational health and safety LTIFR for BRSR Principle 3.",
+    "Target_UOM": "rate",
+    "Expected_Indicator_GT": "SOC-SAFETY-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0051",
+    "ESG_Domain": "Social",
+    "Standard_Tag": "GRI 404-1 / BRSR P3-E8",
+    "Disclosure_Prompt": "Provide employee training hours for BRSR Principle 3.",
+    "Target_UOM": "hours",
+    "Expected_Indicator_GT": "SOC-TRAINING-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0052",
+    "ESG_Domain": "Governance",
+    "Standard_Tag": "GRI 2-9 / ESRS 2 GOV-1",
+    "Disclosure_Prompt": "Provide independent directors share (%) on the Board for governance review.",
+    "Target_UOM": "%",
+    "Expected_Indicator_GT": "GOV-BOARD-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0053",
+    "ESG_Domain": "Governance",
+    "Standard_Tag": "BRSR P1-E4 / GRI 205-3",
+    "Disclosure_Prompt": "Provide ethics and anti-corruption violation counts for BRSR Principle 1.",
+    "Target_UOM": "count",
+    "Expected_Indicator_GT": "GOV-ETHICS-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0054",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "IFRS S2 / PCAF",
+    "Disclosure_Prompt": "Report biodiversity-sensitive sites located within UNESCO World Heritage protected zones.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "MISSING-SCOPE3-CAT15"
+  },
+  {
+    "Item_Ref": "ESG-Q-0055",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol Scope 1 / GRI 305-1",
+    "Disclosure_Prompt": "Report gross direct Scope 1 carbon emissions in metric tonnes CO2 equivalent.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "ENV-EMISSIONS-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0056",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol Scope 2 Location / GRI 305-2",
+    "Disclosure_Prompt": "Report total Scope 2 location-based CO2e footprint for the reporting year.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "ENV-EMISSIONS-002"
+  },
+  {
+    "Item_Ref": "ESG-Q-0057",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol Scope 2 Market / ESRS E1-6",
+    "Disclosure_Prompt": "Report net Scope 2 market-based GHG emissions under GHG Protocol Scope 2 Guidance.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "ENV-EMISSIONS-002M"
+  },
+  {
+    "Item_Ref": "ESG-Q-0058",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol Scope 3 / IFRS S2-29",
+    "Disclosure_Prompt": "Report Scope 3 value-chain greenhouse gas footprint under GRI 305-3.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "ENV-EMISSIONS-003"
+  },
+  {
+    "Item_Ref": "ESG-Q-0059",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 302-1 / BRSR P6-E1",
+    "Disclosure_Prompt": "Report annual electricity consumption under GRI 302-1.",
+    "Target_UOM": "MWh",
+    "Expected_Indicator_GT": "ENV-ENERGY-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0060",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 302-1 / ESRS E1-5",
+    "Disclosure_Prompt": "Report annual renewable energy usage under ESRS E1-5.",
+    "Target_UOM": "MWh",
+    "Expected_Indicator_GT": "ENV-ENERGY-002"
+  },
+  {
+    "Item_Ref": "ESG-Q-0061",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 303-5 / BRSR P6-E3",
+    "Disclosure_Prompt": "Report annual water consumption for BRSR Principle 6 Essential Indicator 3.",
+    "Target_UOM": "kilolitres",
+    "Expected_Indicator_GT": "ENV-WATER-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0062",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 303-3 / BRSR P6-E3",
+    "Disclosure_Prompt": "Report annual water withdrawal for BRSR Principle 6.",
+    "Target_UOM": "kilolitres",
+    "Expected_Indicator_GT": "ENV-WATER-002"
+  },
+  {
+    "Item_Ref": "ESG-Q-0063",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 306-3 / BRSR P6-E9",
+    "Disclosure_Prompt": "Report annual waste generated for BRSR Principle 6 Essential Indicator 9.",
+    "Target_UOM": "tonnes",
+    "Expected_Indicator_GT": "ENV-WASTE-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0064",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 306-4 / ESRS E5-5",
+    "Disclosure_Prompt": "Report annual recycled waste for BRSR Principle 6.",
+    "Target_UOM": "tonnes",
+    "Expected_Indicator_GT": "ENV-WASTE-002"
+  },
+  {
+    "Item_Ref": "ESG-Q-0065",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol / BRSR / IFRS S2",
+    "Disclosure_Prompt": "Disclose combined GHG inventory total (Scope 1 + 2 + 3) in tonnes CO2e.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "CALC-KPI"
+  },
+  {
+    "Item_Ref": "ESG-Q-0066",
+    "ESG_Domain": "Social",
+    "Standard_Tag": "GRI 2-7 / BRSR Sec A-20",
+    "Disclosure_Prompt": "Report total permanent employees for BRSR Section A.",
+    "Target_UOM": "employees",
+    "Expected_Indicator_GT": "SOC-WORKFORCE-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0067",
+    "ESG_Domain": "Social",
+    "Standard_Tag": "GRI 405-1 / ESRS S1-9",
+    "Disclosure_Prompt": "Report percentage of female employees for BRSR Section A.",
+    "Target_UOM": "%",
+    "Expected_Indicator_GT": "SOC-DIVERSITY-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0068",
+    "ESG_Domain": "Social",
+    "Standard_Tag": "BRSR P3-E11 / GRI 403-9",
+    "Disclosure_Prompt": "Report recordable injury / LTIFR rate across operations.",
+    "Target_UOM": "rate",
+    "Expected_Indicator_GT": "SOC-SAFETY-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0069",
+    "ESG_Domain": "Social",
+    "Standard_Tag": "GRI 404-1 / BRSR P3-E8",
+    "Disclosure_Prompt": "Report annual workforce training hours under ESRS S1-13.",
+    "Target_UOM": "hours",
+    "Expected_Indicator_GT": "SOC-TRAINING-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0070",
+    "ESG_Domain": "Governance",
+    "Standard_Tag": "GRI 2-9 / ESRS 2 GOV-1",
+    "Disclosure_Prompt": "Report board independence ratio under ESRS 2 GOV-1.",
+    "Target_UOM": "%",
+    "Expected_Indicator_GT": "GOV-BOARD-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0071",
+    "ESG_Domain": "Governance",
+    "Standard_Tag": "BRSR P1-E4 / GRI 205-3",
+    "Disclosure_Prompt": "Report confirmed incidents of corruption/bribery under ESRS G1-4.",
+    "Target_UOM": "count",
+    "Expected_Indicator_GT": "GOV-ETHICS-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0072",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "IFRS S2 / PCAF",
+    "Disclosure_Prompt": "Disclose Scope 3 Category 11 emissions from downstream sold products over product lifetime.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "MISSING-SCOPE3-CAT15"
+  },
+  {
+    "Item_Ref": "ESG-Q-0073",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol Scope 1 / GRI 305-1",
+    "Disclosure_Prompt": "State total Scope 1 emissions included in the statutory climate disclosure.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "ENV-EMISSIONS-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0074",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol Scope 2 Location / GRI 305-2",
+    "Disclosure_Prompt": "State gross Scope 2 emissions using regional electricity grid factors.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "ENV-EMISSIONS-002"
+  },
+  {
+    "Item_Ref": "ESG-Q-0075",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol Scope 2 Market / ESRS E1-6",
+    "Disclosure_Prompt": "State Scope 2 market-based emissions for GRI 305-2(b) compliance.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "ENV-EMISSIONS-002M"
+  },
+  {
+    "Item_Ref": "ESG-Q-0076",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol Scope 3 / IFRS S2-29",
+    "Disclosure_Prompt": "State absolute Scope 3 GHG emissions across relevant value chain categories.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "ENV-EMISSIONS-003"
+  },
+  {
+    "Item_Ref": "ESG-Q-0077",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 302-1 / BRSR P6-E1",
+    "Disclosure_Prompt": "State total electricity consumed for BRSR Principle 6 Essential Indicator 1.",
+    "Target_UOM": "MWh",
+    "Expected_Indicator_GT": "ENV-ENERGY-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0078",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 302-1 / ESRS E1-5",
+    "Disclosure_Prompt": "State total renewable power procured or generated on-site.",
+    "Target_UOM": "MWh",
+    "Expected_Indicator_GT": "ENV-ENERGY-002"
+  },
+  {
+    "Item_Ref": "ESG-Q-0079",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 303-5 / BRSR P6-E3",
+    "Disclosure_Prompt": "State total operational water usage in kilolitres.",
+    "Target_UOM": "kilolitres",
+    "Expected_Indicator_GT": "ENV-WATER-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0080",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 303-3 / BRSR P6-E3",
+    "Disclosure_Prompt": "State total volume of water withdrawn across reporting facilities.",
+    "Target_UOM": "kilolitres",
+    "Expected_Indicator_GT": "ENV-WATER-002"
+  },
+  {
+    "Item_Ref": "ESG-Q-0081",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 306-3 / BRSR P6-E9",
+    "Disclosure_Prompt": "State total operational waste generated in tonnes.",
+    "Target_UOM": "tonnes",
+    "Expected_Indicator_GT": "ENV-WASTE-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0082",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 306-4 / ESRS E5-5",
+    "Disclosure_Prompt": "State total tonnage of waste recycled or reused.",
+    "Target_UOM": "tonnes",
+    "Expected_Indicator_GT": "ENV-WASTE-002"
+  },
+  {
+    "Item_Ref": "ESG-Q-0083",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol / BRSR / IFRS S2",
+    "Disclosure_Prompt": "What is the renewable energy share percentage of total electricity/energy consumed?",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "CALC-KPI"
+  },
+  {
+    "Item_Ref": "ESG-Q-0084",
+    "ESG_Domain": "Social",
+    "Standard_Tag": "GRI 2-7 / BRSR Sec A-20",
+    "Disclosure_Prompt": "State global employee headcount in FTE / employees.",
+    "Target_UOM": "employees",
+    "Expected_Indicator_GT": "SOC-WORKFORCE-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0085",
+    "ESG_Domain": "Social",
+    "Standard_Tag": "GRI 405-1 / ESRS S1-9",
+    "Disclosure_Prompt": "State women in workforce share (%) under ESRS S1-9.",
+    "Target_UOM": "%",
+    "Expected_Indicator_GT": "SOC-DIVERSITY-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0086",
+    "ESG_Domain": "Social",
+    "Standard_Tag": "BRSR P3-E11 / GRI 403-9",
+    "Disclosure_Prompt": "State Lost Time Injury Frequency Rate per million hours worked.",
+    "Target_UOM": "rate",
+    "Expected_Indicator_GT": "SOC-SAFETY-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0087",
+    "ESG_Domain": "Social",
+    "Standard_Tag": "GRI 404-1 / BRSR P3-E8",
+    "Disclosure_Prompt": "State total employee training & development hours.",
+    "Target_UOM": "hours",
+    "Expected_Indicator_GT": "SOC-TRAINING-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0088",
+    "ESG_Domain": "Governance",
+    "Standard_Tag": "GRI 2-9 / ESRS 2 GOV-1",
+    "Disclosure_Prompt": "State percentage of independent board members.",
+    "Target_UOM": "%",
+    "Expected_Indicator_GT": "GOV-BOARD-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0089",
+    "ESG_Domain": "Governance",
+    "Standard_Tag": "BRSR P1-E4 / GRI 205-3",
+    "Disclosure_Prompt": "State count of substantiated ethics/bribery complaints.",
+    "Target_UOM": "count",
+    "Expected_Indicator_GT": "GOV-ETHICS-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0090",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "IFRS S2 / PCAF",
+    "Disclosure_Prompt": "Provide percentage of executive compensation directly linked to Scope 3 reduction milestones.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "MISSING-SCOPE3-CAT15"
+  },
+  {
+    "Item_Ref": "ESG-Q-0091",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol Scope 1 / GRI 305-1",
+    "Disclosure_Prompt": "What is the verified Scope 1 direct emissions figure for the reporting period?",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "ENV-EMISSIONS-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0092",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol Scope 2 Location / GRI 305-2",
+    "Disclosure_Prompt": "What is the location-based Scope 2 GHG emission figure reported under IFRS S2?",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "ENV-EMISSIONS-002"
+  },
+  {
+    "Item_Ref": "ESG-Q-0093",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol Scope 2 Market / ESRS E1-6",
+    "Disclosure_Prompt": "Indicate indirect electricity emissions using the market-based accounting method.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "ENV-EMISSIONS-002M"
+  },
+  {
+    "Item_Ref": "ESG-Q-0094",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol Scope 3 / IFRS S2-29",
+    "Disclosure_Prompt": "What is the reported Scope 3 emission total for the fiscal year?",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "ENV-EMISSIONS-003"
+  },
+  {
+    "Item_Ref": "ESG-Q-0095",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 302-1 / BRSR P6-E1",
+    "Disclosure_Prompt": "How many megawatt-hours (MWh) of electricity were consumed?",
+    "Target_UOM": "MWh",
+    "Expected_Indicator_GT": "ENV-ENERGY-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0096",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 302-1 / ESRS E1-5",
+    "Disclosure_Prompt": "How many MWh of renewable energy were consumed across facilities?",
+    "Target_UOM": "MWh",
+    "Expected_Indicator_GT": "ENV-ENERGY-002"
+  },
+  {
+    "Item_Ref": "ESG-Q-0097",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 303-5 / BRSR P6-E3",
+    "Disclosure_Prompt": "How many kilolitres of water were consumed in the reporting period?",
+    "Target_UOM": "kilolitres",
+    "Expected_Indicator_GT": "ENV-WATER-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0098",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 303-3 / BRSR P6-E3",
+    "Disclosure_Prompt": "How many kilolitres of water were withdrawn from all sources?",
+    "Target_UOM": "kilolitres",
+    "Expected_Indicator_GT": "ENV-WATER-002"
+  },
+  {
+    "Item_Ref": "ESG-Q-0099",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 306-3 / BRSR P6-E9",
+    "Disclosure_Prompt": "How many tonnes of waste were generated across facilities?",
+    "Target_UOM": "tonnes",
+    "Expected_Indicator_GT": "ENV-WASTE-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0100",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 306-4 / ESRS E5-5",
+    "Disclosure_Prompt": "How many tonnes of waste were recycled during the reporting year?",
+    "Target_UOM": "tonnes",
+    "Expected_Indicator_GT": "ENV-WASTE-002"
+  },
+  {
+    "Item_Ref": "ESG-Q-0101",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol / BRSR / IFRS S2",
+    "Disclosure_Prompt": "Calculate the percentage of total energy/electricity sourced from renewable energy.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "CALC-KPI"
+  },
+  {
+    "Item_Ref": "ESG-Q-0102",
+    "ESG_Domain": "Social",
+    "Standard_Tag": "GRI 2-7 / BRSR Sec A-20",
+    "Disclosure_Prompt": "How many total employees worked at the organization during the period?",
+    "Target_UOM": "employees",
+    "Expected_Indicator_GT": "SOC-WORKFORCE-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0103",
+    "ESG_Domain": "Social",
+    "Standard_Tag": "GRI 405-1 / ESRS S1-9",
+    "Disclosure_Prompt": "What is the share of women in the organization's workforce?",
+    "Target_UOM": "%",
+    "Expected_Indicator_GT": "SOC-DIVERSITY-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0104",
+    "ESG_Domain": "Social",
+    "Standard_Tag": "BRSR P3-E11 / GRI 403-9",
+    "Disclosure_Prompt": "What was the employee LTIFR during the reporting period?",
+    "Target_UOM": "rate",
+    "Expected_Indicator_GT": "SOC-SAFETY-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0105",
+    "ESG_Domain": "Social",
+    "Standard_Tag": "GRI 404-1 / BRSR P3-E8",
+    "Disclosure_Prompt": "How many training hours were completed by employees?",
+    "Target_UOM": "hours",
+    "Expected_Indicator_GT": "SOC-TRAINING-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0106",
+    "ESG_Domain": "Governance",
+    "Standard_Tag": "GRI 2-9 / ESRS 2 GOV-1",
+    "Disclosure_Prompt": "What is the board independence percentage?",
+    "Target_UOM": "%",
+    "Expected_Indicator_GT": "GOV-BOARD-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0107",
+    "ESG_Domain": "Governance",
+    "Standard_Tag": "BRSR P1-E4 / GRI 205-3",
+    "Disclosure_Prompt": "How many anti-corruption incidents were recorded in the reporting period?",
+    "Target_UOM": "count",
+    "Expected_Indicator_GT": "GOV-ETHICS-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0108",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "IFRS S2 / PCAF",
+    "Disclosure_Prompt": "State total plastic packaging recycled via closed-loop post-consumer collection programs.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "MISSING-SCOPE3-CAT15"
+  },
+  {
+    "Item_Ref": "ESG-Q-0109",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol Scope 1 / GRI 305-1",
+    "Disclosure_Prompt": "Indicate direct GHG emissions falling under Scope 1 boundary.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "ENV-EMISSIONS-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0110",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol Scope 2 Location / GRI 305-2",
+    "Disclosure_Prompt": "Specify Scope 2 location-based indirect energy emissions across facilities.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "ENV-EMISSIONS-002"
+  },
+  {
+    "Item_Ref": "ESG-Q-0111",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol Scope 2 Market / ESRS E1-6",
+    "Disclosure_Prompt": "What is the market-based Scope 2 total in tonnes CO2e?",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "ENV-EMISSIONS-002M"
+  },
+  {
+    "Item_Ref": "ESG-Q-0112",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol Scope 3 / IFRS S2-29",
+    "Disclosure_Prompt": "Disclose Scope 3 indirect emissions included in IFRS S2 climate disclosures.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "ENV-EMISSIONS-003"
+  },
+  {
+    "Item_Ref": "ESG-Q-0113",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 302-1 / BRSR P6-E1",
+    "Disclosure_Prompt": "Specify organizational electricity consumption for the reporting period.",
+    "Target_UOM": "MWh",
+    "Expected_Indicator_GT": "ENV-ENERGY-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0114",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 302-1 / ESRS E1-5",
+    "Disclosure_Prompt": "Specify clean/green energy consumption for the fiscal reporting period.",
+    "Target_UOM": "MWh",
+    "Expected_Indicator_GT": "ENV-ENERGY-002"
+  },
+  {
+    "Item_Ref": "ESG-Q-0115",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 303-5 / BRSR P6-E3",
+    "Disclosure_Prompt": "Specify corporate water consumption across manufacturing or office sites.",
+    "Target_UOM": "kilolitres",
+    "Expected_Indicator_GT": "ENV-WATER-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0116",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 303-3 / BRSR P6-E3",
+    "Disclosure_Prompt": "Specify freshwater and third-party water withdrawal volume.",
+    "Target_UOM": "kilolitres",
+    "Expected_Indicator_GT": "ENV-WATER-002"
+  },
+  {
+    "Item_Ref": "ESG-Q-0117",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 306-3 / BRSR P6-E9",
+    "Disclosure_Prompt": "Specify corporate waste generation volume for ESRS E5-5.",
+    "Target_UOM": "tonnes",
+    "Expected_Indicator_GT": "ENV-WASTE-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0118",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 306-4 / ESRS E5-5",
+    "Disclosure_Prompt": "Specify waste diverted from disposal across reporting sites.",
+    "Target_UOM": "tonnes",
+    "Expected_Indicator_GT": "ENV-WASTE-002"
+  },
+  {
+    "Item_Ref": "ESG-Q-0119",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol / BRSR / IFRS S2",
+    "Disclosure_Prompt": "What is the organization's waste recycling rate percentage?",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "CALC-KPI"
+  },
+  {
+    "Item_Ref": "ESG-Q-0120",
+    "ESG_Domain": "Social",
+    "Standard_Tag": "GRI 2-7 / BRSR Sec A-20",
+    "Disclosure_Prompt": "Specify total own workforce headcount under ESRS S1-6.",
+    "Target_UOM": "employees",
+    "Expected_Indicator_GT": "SOC-WORKFORCE-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0121",
+    "ESG_Domain": "Social",
+    "Standard_Tag": "GRI 405-1 / ESRS S1-9",
+    "Disclosure_Prompt": "Specify female workforce diversity percentage.",
+    "Target_UOM": "%",
+    "Expected_Indicator_GT": "SOC-DIVERSITY-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0122",
+    "ESG_Domain": "Social",
+    "Standard_Tag": "BRSR P3-E11 / GRI 403-9",
+    "Disclosure_Prompt": "Specify workplace safety LTIFR under ESRS S1-14.",
+    "Target_UOM": "rate",
+    "Expected_Indicator_GT": "SOC-SAFETY-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0123",
+    "ESG_Domain": "Social",
+    "Standard_Tag": "GRI 404-1 / BRSR P3-E8",
+    "Disclosure_Prompt": "Specify employee upskilling and safety training hours.",
+    "Target_UOM": "hours",
+    "Expected_Indicator_GT": "SOC-TRAINING-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0124",
+    "ESG_Domain": "Governance",
+    "Standard_Tag": "GRI 2-9 / ESRS 2 GOV-1",
+    "Disclosure_Prompt": "Specify independent director representation on the Board.",
+    "Target_UOM": "%",
+    "Expected_Indicator_GT": "GOV-BOARD-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0125",
+    "ESG_Domain": "Governance",
+    "Standard_Tag": "BRSR P1-E4 / GRI 205-3",
+    "Disclosure_Prompt": "Specify confirmed bribery or corruption cases.",
+    "Target_UOM": "count",
+    "Expected_Indicator_GT": "GOV-ETHICS-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0126",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "IFRS S2 / PCAF",
+    "Disclosure_Prompt": "Disclose suppliers audited under SA8000 social accountability standard in Tier 2 supply chain.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "MISSING-SCOPE3-CAT15"
+  },
+  {
+    "Item_Ref": "ESG-Q-0127",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol Scope 1 / GRI 305-1",
+    "Disclosure_Prompt": "Provide Scope 1 emissions reported under BRSR Principle 6 / IFRS S2.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "ENV-EMISSIONS-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0128",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol Scope 2 Location / GRI 305-2",
+    "Disclosure_Prompt": "How much Scope 2 CO2e was emitted from grid electricity (location-based)?",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "ENV-EMISSIONS-002"
+  },
+  {
+    "Item_Ref": "ESG-Q-0129",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol Scope 2 Market / ESRS E1-6",
+    "Disclosure_Prompt": "Disclose market-based Scope 2 figure reflecting renewable energy certificates.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "ENV-EMISSIONS-002M"
+  },
+  {
+    "Item_Ref": "ESG-Q-0130",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol Scope 3 / IFRS S2-29",
+    "Disclosure_Prompt": "Specify total Scope 3 CO2e across purchased goods, travel, and use of products.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "ENV-EMISSIONS-003"
+  },
+  {
+    "Item_Ref": "ESG-Q-0131",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 302-1 / BRSR P6-E1",
+    "Disclosure_Prompt": "Provide purchased electricity volume used in Scope 2 calculations.",
+    "Target_UOM": "MWh",
+    "Expected_Indicator_GT": "ENV-ENERGY-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0132",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 302-1 / ESRS E1-5",
+    "Disclosure_Prompt": "Provide renewable energy consumption used to calculate renewable share %.",
+    "Target_UOM": "MWh",
+    "Expected_Indicator_GT": "ENV-ENERGY-002"
+  },
+  {
+    "Item_Ref": "ESG-Q-0133",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 303-5 / BRSR P6-E3",
+    "Disclosure_Prompt": "Provide total water consumption figure for ESRS E3-4.",
+    "Target_UOM": "kilolitres",
+    "Expected_Indicator_GT": "ENV-WATER-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0134",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 303-3 / BRSR P6-E3",
+    "Disclosure_Prompt": "Provide total water withdrawal metric for ESRS E3-4.",
+    "Target_UOM": "kilolitres",
+    "Expected_Indicator_GT": "ENV-WATER-002"
+  },
+  {
+    "Item_Ref": "ESG-Q-0135",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 306-3 / BRSR P6-E9",
+    "Disclosure_Prompt": "Provide total waste generated prior to recycling or recovery.",
+    "Target_UOM": "tonnes",
+    "Expected_Indicator_GT": "ENV-WASTE-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0136",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 306-4 / ESRS E5-5",
+    "Disclosure_Prompt": "Provide recycled waste volume for ESRS E5-5 circularity metrics.",
+    "Target_UOM": "tonnes",
+    "Expected_Indicator_GT": "ENV-WASTE-002"
+  },
+  {
+    "Item_Ref": "ESG-Q-0137",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol / BRSR / IFRS S2",
+    "Disclosure_Prompt": "Provide the percentage of generated waste that was recycled or diverted.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "CALC-KPI"
+  },
+  {
+    "Item_Ref": "ESG-Q-0138",
+    "ESG_Domain": "Social",
+    "Standard_Tag": "GRI 2-7 / BRSR Sec A-20",
+    "Disclosure_Prompt": "Provide total employee count used in emissions-per-employee intensity KPI.",
+    "Target_UOM": "employees",
+    "Expected_Indicator_GT": "SOC-WORKFORCE-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0139",
+    "ESG_Domain": "Social",
+    "Standard_Tag": "GRI 405-1 / ESRS S1-9",
+    "Disclosure_Prompt": "Provide gender representation metric across employees.",
+    "Target_UOM": "%",
+    "Expected_Indicator_GT": "SOC-DIVERSITY-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0140",
+    "ESG_Domain": "Social",
+    "Standard_Tag": "BRSR P3-E11 / GRI 403-9",
+    "Disclosure_Prompt": "Provide health & safety injury frequency metric.",
+    "Target_UOM": "rate",
+    "Expected_Indicator_GT": "SOC-SAFETY-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0141",
+    "ESG_Domain": "Social",
+    "Standard_Tag": "GRI 404-1 / BRSR P3-E8",
+    "Disclosure_Prompt": "Provide average or aggregate training hours per reporting cycle.",
+    "Target_UOM": "hours",
+    "Expected_Indicator_GT": "SOC-TRAINING-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0142",
+    "ESG_Domain": "Governance",
+    "Standard_Tag": "GRI 2-9 / ESRS 2 GOV-1",
+    "Disclosure_Prompt": "Provide governance oversight board independence %.",
+    "Target_UOM": "%",
+    "Expected_Indicator_GT": "GOV-BOARD-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0143",
+    "ESG_Domain": "Governance",
+    "Standard_Tag": "BRSR P1-E4 / GRI 205-3",
+    "Disclosure_Prompt": "Provide anti-corruption incident count.",
+    "Target_UOM": "count",
+    "Expected_Indicator_GT": "GOV-ETHICS-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0144",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "IFRS S2 / PCAF",
+    "Disclosure_Prompt": "Report unadjusted median gender pay gap percentage across global engineering bands.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "MISSING-SCOPE3-CAT15"
+  },
+  {
+    "Item_Ref": "ESG-Q-0145",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol Scope 1 / GRI 305-1",
+    "Disclosure_Prompt": "Specify annual Scope 1 greenhouse gas footprint across owned facilities.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "ENV-EMISSIONS-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0146",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol Scope 2 Location / GRI 305-2",
+    "Disclosure_Prompt": "Report Scope 2 location-based figure required for GHG Protocol dual reporting.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "ENV-EMISSIONS-002"
+  },
+  {
+    "Item_Ref": "ESG-Q-0147",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol Scope 2 Market / ESRS E1-6",
+    "Disclosure_Prompt": "Provide Scope 2 market-based indirect emissions under ESRS E1-6.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "ENV-EMISSIONS-002M"
+  },
+  {
+    "Item_Ref": "ESG-Q-0148",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol Scope 3 / IFRS S2-29",
+    "Disclosure_Prompt": "Provide Scope 3 greenhouse gas emissions for BRSR Leadership Indicator 2.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "ENV-EMISSIONS-003"
+  },
+  {
+    "Item_Ref": "ESG-Q-0149",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 302-1 / BRSR P6-E1",
+    "Disclosure_Prompt": "Disclose total electrical power consumption across reporting boundaries.",
+    "Target_UOM": "MWh",
+    "Expected_Indicator_GT": "ENV-ENERGY-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0150",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 302-1 / ESRS E1-5",
+    "Disclosure_Prompt": "Disclose total energy from renewable sources under BRSR Principle 6.",
+    "Target_UOM": "MWh",
+    "Expected_Indicator_GT": "ENV-ENERGY-002"
+  },
+  {
+    "Item_Ref": "ESG-Q-0151",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 303-5 / BRSR P6-E3",
+    "Disclosure_Prompt": "Disclose freshwater/total water consumed during the fiscal year.",
+    "Target_UOM": "kilolitres",
+    "Expected_Indicator_GT": "ENV-WATER-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0152",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 303-3 / BRSR P6-E3",
+    "Disclosure_Prompt": "Disclose gross water withdrawal prior to recycling or discharge.",
+    "Target_UOM": "kilolitres",
+    "Expected_Indicator_GT": "ENV-WATER-002"
+  },
+  {
+    "Item_Ref": "ESG-Q-0153",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 306-3 / BRSR P6-E9",
+    "Disclosure_Prompt": "Disclose total waste footprint during the reporting period.",
+    "Target_UOM": "tonnes",
+    "Expected_Indicator_GT": "ENV-WASTE-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0154",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 306-4 / ESRS E5-5",
+    "Disclosure_Prompt": "Disclose total waste recovered, recycled, or composted in tonnes.",
+    "Target_UOM": "tonnes",
+    "Expected_Indicator_GT": "ENV-WASTE-002"
+  },
+  {
+    "Item_Ref": "ESG-Q-0155",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol / BRSR / IFRS S2",
+    "Disclosure_Prompt": "Disclose deterministic total GHG emissions calculated from Scope 1, 2, and 3.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "CALC-KPI"
+  },
+  {
+    "Item_Ref": "ESG-Q-0156",
+    "ESG_Domain": "Social",
+    "Standard_Tag": "GRI 2-7 / BRSR Sec A-20",
+    "Disclosure_Prompt": "Disclose total headcount across operational regions.",
+    "Target_UOM": "employees",
+    "Expected_Indicator_GT": "SOC-WORKFORCE-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0157",
+    "ESG_Domain": "Social",
+    "Standard_Tag": "GRI 405-1 / ESRS S1-9",
+    "Disclosure_Prompt": "Disclose % women employees across total workforce.",
+    "Target_UOM": "%",
+    "Expected_Indicator_GT": "SOC-DIVERSITY-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0158",
+    "ESG_Domain": "Social",
+    "Standard_Tag": "BRSR P3-E11 / GRI 403-9",
+    "Disclosure_Prompt": "Disclose lost-time injury rate across manufacturing and offices.",
+    "Target_UOM": "rate",
+    "Expected_Indicator_GT": "SOC-SAFETY-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0159",
+    "ESG_Domain": "Social",
+    "Standard_Tag": "GRI 404-1 / BRSR P3-E8",
+    "Disclosure_Prompt": "Disclose workforce learning hours across the organization.",
+    "Target_UOM": "hours",
+    "Expected_Indicator_GT": "SOC-TRAINING-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0160",
+    "ESG_Domain": "Governance",
+    "Standard_Tag": "GRI 2-9 / ESRS 2 GOV-1",
+    "Disclosure_Prompt": "Disclose share of independent directors overseeing ESG strategy.",
+    "Target_UOM": "%",
+    "Expected_Indicator_GT": "GOV-BOARD-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0161",
+    "ESG_Domain": "Governance",
+    "Standard_Tag": "BRSR P1-E4 / GRI 205-3",
+    "Disclosure_Prompt": "Disclose confirmed ethics & compliance breaches.",
+    "Target_UOM": "count",
+    "Expected_Indicator_GT": "GOV-ETHICS-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0162",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "IFRS S2 / PCAF",
+    "Disclosure_Prompt": "Provide number of whistleblower retaliation claims substantiated by external ombudsman.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "MISSING-SCOPE3-CAT15"
+  },
+  {
+    "Item_Ref": "ESG-Q-0163",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol Scope 1 / GRI 305-1",
+    "Disclosure_Prompt": "Report direct emissions from owned or controlled sources (Scope 1).",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "ENV-EMISSIONS-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0164",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol Scope 2 Location / GRI 305-2",
+    "Disclosure_Prompt": "Provide location-based Scope 2 emissions under GRI 305-2(a).",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "ENV-EMISSIONS-002"
+  },
+  {
+    "Item_Ref": "ESG-Q-0165",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol Scope 2 Market / ESRS E1-6",
+    "Disclosure_Prompt": "Report market-based Scope 2 emissions for dual-reporting completeness.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "ENV-EMISSIONS-002M"
+  },
+  {
+    "Item_Ref": "ESG-Q-0166",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol Scope 3 / IFRS S2-29",
+    "Disclosure_Prompt": "Indicate annual Scope 3 emissions across upstream and downstream operations.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "ENV-EMISSIONS-003"
+  },
+  {
+    "Item_Ref": "ESG-Q-0167",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 302-1 / BRSR P6-E1",
+    "Disclosure_Prompt": "Report annual operational electricity demand in MWh.",
+    "Target_UOM": "MWh",
+    "Expected_Indicator_GT": "ENV-ENERGY-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0168",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 302-1 / ESRS E1-5",
+    "Disclosure_Prompt": "Report verified renewable electricity consumption (PPAs, I-RECs, rooftop solar).",
+    "Target_UOM": "MWh",
+    "Expected_Indicator_GT": "ENV-ENERGY-002"
+  },
+  {
+    "Item_Ref": "ESG-Q-0169",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 303-5 / BRSR P6-E3",
+    "Disclosure_Prompt": "Report net water consumption in normalized kilolitres.",
+    "Target_UOM": "kilolitres",
+    "Expected_Indicator_GT": "ENV-WATER-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0170",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 303-3 / BRSR P6-E3",
+    "Disclosure_Prompt": "Report annual water withdrawal in normalized kilolitres (m3).",
+    "Target_UOM": "kilolitres",
+    "Expected_Indicator_GT": "ENV-WATER-002"
+  },
+  {
+    "Item_Ref": "ESG-Q-0171",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 306-3 / BRSR P6-E9",
+    "Disclosure_Prompt": "Report annual waste generation in metric tonnes.",
+    "Target_UOM": "tonnes",
+    "Expected_Indicator_GT": "ENV-WASTE-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0172",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 306-4 / ESRS E5-5",
+    "Disclosure_Prompt": "Report annual recycled waste tonnage in metric tonnes.",
+    "Target_UOM": "tonnes",
+    "Expected_Indicator_GT": "ENV-WASTE-002"
+  },
+  {
+    "Item_Ref": "ESG-Q-0173",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol / BRSR / IFRS S2",
+    "Disclosure_Prompt": "Report consolidated GHG inventory total using location-based Scope 2.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "CALC-KPI"
+  },
+  {
+    "Item_Ref": "ESG-Q-0174",
+    "ESG_Domain": "Social",
+    "Standard_Tag": "GRI 2-7 / BRSR Sec A-20",
+    "Disclosure_Prompt": "Report total workforce size at year-end.",
+    "Target_UOM": "employees",
+    "Expected_Indicator_GT": "SOC-WORKFORCE-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0175",
+    "ESG_Domain": "Social",
+    "Standard_Tag": "GRI 405-1 / ESRS S1-9",
+    "Disclosure_Prompt": "Report female participation rate in company workforce.",
+    "Target_UOM": "%",
+    "Expected_Indicator_GT": "SOC-DIVERSITY-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0176",
+    "ESG_Domain": "Social",
+    "Standard_Tag": "BRSR P3-E11 / GRI 403-9",
+    "Disclosure_Prompt": "Report annual occupational LTIFR safety score.",
+    "Target_UOM": "rate",
+    "Expected_Indicator_GT": "SOC-SAFETY-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0177",
+    "ESG_Domain": "Social",
+    "Standard_Tag": "GRI 404-1 / BRSR P3-E8",
+    "Disclosure_Prompt": "Report annual training hours investment.",
+    "Target_UOM": "hours",
+    "Expected_Indicator_GT": "SOC-TRAINING-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0178",
+    "ESG_Domain": "Governance",
+    "Standard_Tag": "GRI 2-9 / ESRS 2 GOV-1",
+    "Disclosure_Prompt": "Report Board independence percentage for IFRS S2 governance.",
+    "Target_UOM": "%",
+    "Expected_Indicator_GT": "GOV-BOARD-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0179",
+    "ESG_Domain": "Governance",
+    "Standard_Tag": "BRSR P1-E4 / GRI 205-3",
+    "Disclosure_Prompt": "Report number of corruption or bribery incidents.",
+    "Target_UOM": "count",
+    "Expected_Indicator_GT": "GOV-ETHICS-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0180",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "IFRS S2 / PCAF",
+    "Disclosure_Prompt": "Disclose climate Value-at-Risk (VaR) under NGFS Net Zero 2050 1.5C scenario.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "MISSING-SCOPE3-CAT15"
+  },
+  {
+    "Item_Ref": "ESG-Q-0181",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol Scope 1 / GRI 305-1",
+    "Disclosure_Prompt": "How many tonnes of CO2e were emitted directly via Scope 1 activities?",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "ENV-EMISSIONS-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0182",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol Scope 2 Location / GRI 305-2",
+    "Disclosure_Prompt": "Disclose indirect purchased energy emissions (Scope 2 location-based).",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "ENV-EMISSIONS-002"
+  },
+  {
+    "Item_Ref": "ESG-Q-0183",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol Scope 2 Market / ESRS E1-6",
+    "Disclosure_Prompt": "Specify contractual market-based Scope 2 GHG emissions.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "ENV-EMISSIONS-002M"
+  },
+  {
+    "Item_Ref": "ESG-Q-0184",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol Scope 3 / IFRS S2-29",
+    "Disclosure_Prompt": "Report total Scope 3 GHG inventory in tonnes CO2e.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "ENV-EMISSIONS-003"
+  },
+  {
+    "Item_Ref": "ESG-Q-0185",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 302-1 / BRSR P6-E1",
+    "Disclosure_Prompt": "What is the verified electricity consumption figure for the company?",
+    "Target_UOM": "MWh",
+    "Expected_Indicator_GT": "ENV-ENERGY-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0186",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 302-1 / ESRS E1-5",
+    "Disclosure_Prompt": "What is the organization's annual renewable energy intake in MWh?",
+    "Target_UOM": "MWh",
+    "Expected_Indicator_GT": "ENV-ENERGY-002"
+  },
+  {
+    "Item_Ref": "ESG-Q-0187",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 303-5 / BRSR P6-E3",
+    "Disclosure_Prompt": "What is the verified water consumption disclosure for the company?",
+    "Target_UOM": "kilolitres",
+    "Expected_Indicator_GT": "ENV-WATER-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0188",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 303-3 / BRSR P6-E3",
+    "Disclosure_Prompt": "What is the company's reported water withdrawal figure?",
+    "Target_UOM": "kilolitres",
+    "Expected_Indicator_GT": "ENV-WATER-002"
+  },
+  {
+    "Item_Ref": "ESG-Q-0189",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 306-3 / BRSR P6-E9",
+    "Disclosure_Prompt": "What is the verified waste generated figure for the organization?",
+    "Target_UOM": "tonnes",
+    "Expected_Indicator_GT": "ENV-WASTE-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0190",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 306-4 / ESRS E5-5",
+    "Disclosure_Prompt": "What is the company's reported recycled waste volume?",
+    "Target_UOM": "tonnes",
+    "Expected_Indicator_GT": "ENV-WASTE-002"
+  },
+  {
+    "Item_Ref": "ESG-Q-0191",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol / BRSR / IFRS S2",
+    "Disclosure_Prompt": "Provide calculated renewable energy percentage share.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "CALC-KPI"
+  },
+  {
+    "Item_Ref": "ESG-Q-0192",
+    "ESG_Domain": "Social",
+    "Standard_Tag": "GRI 2-7 / BRSR Sec A-20",
+    "Disclosure_Prompt": "What is the reported total employee headcount?",
+    "Target_UOM": "employees",
+    "Expected_Indicator_GT": "SOC-WORKFORCE-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0193",
+    "ESG_Domain": "Social",
+    "Standard_Tag": "GRI 405-1 / ESRS S1-9",
+    "Disclosure_Prompt": "What percentage of total employees are women?",
+    "Target_UOM": "%",
+    "Expected_Indicator_GT": "SOC-DIVERSITY-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0194",
+    "ESG_Domain": "Social",
+    "Standard_Tag": "BRSR P3-E11 / GRI 403-9",
+    "Disclosure_Prompt": "What is the reported LTIFR for the workforce?",
+    "Target_UOM": "rate",
+    "Expected_Indicator_GT": "SOC-SAFETY-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0195",
+    "ESG_Domain": "Social",
+    "Standard_Tag": "GRI 404-1 / BRSR P3-E8",
+    "Disclosure_Prompt": "What is the reported employee training hours figure?",
+    "Target_UOM": "hours",
+    "Expected_Indicator_GT": "SOC-TRAINING-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0196",
+    "ESG_Domain": "Governance",
+    "Standard_Tag": "GRI 2-9 / ESRS 2 GOV-1",
+    "Disclosure_Prompt": "What proportion of the Board is independent?",
+    "Target_UOM": "%",
+    "Expected_Indicator_GT": "GOV-BOARD-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0197",
+    "ESG_Domain": "Governance",
+    "Standard_Tag": "BRSR P1-E4 / GRI 205-3",
+    "Disclosure_Prompt": "What is the count of confirmed anti-corruption violations?",
+    "Target_UOM": "count",
+    "Expected_Indicator_GT": "GOV-ETHICS-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0198",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "IFRS S2 / PCAF",
+    "Disclosure_Prompt": "Report embodied carbon intensity (kgCO2e/m2) for newly constructed warehouse facilities.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "MISSING-SCOPE3-CAT15"
+  },
+  {
+    "Item_Ref": "ESG-Q-0199",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol Scope 1 / GRI 305-1",
+    "Disclosure_Prompt": "Provide absolute Scope 1 GHG inventory total for the fiscal year.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "ENV-EMISSIONS-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0200",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol Scope 2 Location / GRI 305-2",
+    "Disclosure_Prompt": "State Scope 2 location-based GHG total in metric tonnes CO2e.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "ENV-EMISSIONS-002"
+  },
+  {
+    "Item_Ref": "ESG-Q-0201",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol Scope 2 Market / ESRS E1-6",
+    "Disclosure_Prompt": "How many tonnes CO2e were reported under Scope 2 market-based accounting?",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "ENV-EMISSIONS-002M"
+  },
+  {
+    "Item_Ref": "ESG-Q-0202",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol Scope 3 / IFRS S2-29",
+    "Disclosure_Prompt": "How much Scope 3 CO2e was reported across the corporate value chain?",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "ENV-EMISSIONS-003"
+  },
+  {
+    "Item_Ref": "ESG-Q-0203",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 302-1 / BRSR P6-E1",
+    "Disclosure_Prompt": "Indicate electricity consumption used for renewable energy share calculation.",
+    "Target_UOM": "MWh",
+    "Expected_Indicator_GT": "ENV-ENERGY-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0204",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 302-1 / ESRS E1-5",
+    "Disclosure_Prompt": "Indicate renewable energy consumption supporting Scope 2 decarbonization.",
+    "Target_UOM": "MWh",
+    "Expected_Indicator_GT": "ENV-ENERGY-002"
+  },
+  {
+    "Item_Ref": "ESG-Q-0205",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 303-5 / BRSR P6-E3",
+    "Disclosure_Prompt": "Indicate water consumption across reporting boundaries.",
+    "Target_UOM": "kilolitres",
+    "Expected_Indicator_GT": "ENV-WATER-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0206",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 303-3 / BRSR P6-E3",
+    "Disclosure_Prompt": "Indicate total water withdrawn for operational use.",
+    "Target_UOM": "kilolitres",
+    "Expected_Indicator_GT": "ENV-WATER-002"
+  },
+  {
+    "Item_Ref": "ESG-Q-0207",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 306-3 / BRSR P6-E9",
+    "Disclosure_Prompt": "Indicate total waste produced across operations.",
+    "Target_UOM": "tonnes",
+    "Expected_Indicator_GT": "ENV-WASTE-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0208",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 306-4 / ESRS E5-5",
+    "Disclosure_Prompt": "Indicate waste sent for recycling or material recovery.",
+    "Target_UOM": "tonnes",
+    "Expected_Indicator_GT": "ENV-WASTE-002"
+  },
+  {
+    "Item_Ref": "ESG-Q-0209",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol / BRSR / IFRS S2",
+    "Disclosure_Prompt": "State calculated waste diversion/recycling rate (%).",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "CALC-KPI"
+  },
+  {
+    "Item_Ref": "ESG-Q-0210",
+    "ESG_Domain": "Social",
+    "Standard_Tag": "GRI 2-7 / BRSR Sec A-20",
+    "Disclosure_Prompt": "Indicate full-time employee count for social sustainability reporting.",
+    "Target_UOM": "employees",
+    "Expected_Indicator_GT": "SOC-WORKFORCE-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0211",
+    "ESG_Domain": "Social",
+    "Standard_Tag": "GRI 405-1 / ESRS S1-9",
+    "Disclosure_Prompt": "Indicate workforce gender diversity percentage.",
+    "Target_UOM": "%",
+    "Expected_Indicator_GT": "SOC-DIVERSITY-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0212",
+    "ESG_Domain": "Social",
+    "Standard_Tag": "BRSR P3-E11 / GRI 403-9",
+    "Disclosure_Prompt": "Indicate lost time injury frequency rate in safety disclosures.",
+    "Target_UOM": "rate",
+    "Expected_Indicator_GT": "SOC-SAFETY-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0213",
+    "ESG_Domain": "Social",
+    "Standard_Tag": "GRI 404-1 / BRSR P3-E8",
+    "Disclosure_Prompt": "Indicate total employee learning hours.",
+    "Target_UOM": "hours",
+    "Expected_Indicator_GT": "SOC-TRAINING-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0214",
+    "ESG_Domain": "Governance",
+    "Standard_Tag": "GRI 2-9 / ESRS 2 GOV-1",
+    "Disclosure_Prompt": "Indicate board independence level (%).",
+    "Target_UOM": "%",
+    "Expected_Indicator_GT": "GOV-BOARD-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0215",
+    "ESG_Domain": "Governance",
+    "Standard_Tag": "BRSR P1-E4 / GRI 205-3",
+    "Disclosure_Prompt": "Indicate substantiated ethics/bribery incidents.",
+    "Target_UOM": "count",
+    "Expected_Indicator_GT": "GOV-ETHICS-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0216",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "IFRS S2 / PCAF",
+    "Disclosure_Prompt": "Provide percentage of critical minerals sourced from conflict-free RMI certified smelters.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "MISSING-SCOPE3-CAT15"
+  },
+  {
+    "Item_Ref": "ESG-Q-0217",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol Scope 1 / GRI 305-1",
+    "Disclosure_Prompt": "Disclose Scope 1 emissions subject to operational control boundary.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "ENV-EMISSIONS-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0218",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol Scope 2 Location / GRI 305-2",
+    "Disclosure_Prompt": "Indicate annual Scope 2 emissions before contractual renewable adjustments.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "ENV-EMISSIONS-002"
+  },
+  {
+    "Item_Ref": "ESG-Q-0219",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol Scope 2 Market / ESRS E1-6",
+    "Disclosure_Prompt": "State Scope 2 market-based emissions after accounting for zero-emission PPAs.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "ENV-EMISSIONS-002M"
+  },
+  {
+    "Item_Ref": "ESG-Q-0220",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol Scope 3 / IFRS S2-29",
+    "Disclosure_Prompt": "State Scope 3 emissions figure tracked under ESRS E1-6.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "ENV-EMISSIONS-003"
+  },
+  {
+    "Item_Ref": "ESG-Q-0221",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 302-1 / BRSR P6-E1",
+    "Disclosure_Prompt": "State total electricity consumed across plants, offices, and data centers.",
+    "Target_UOM": "MWh",
+    "Expected_Indicator_GT": "ENV-ENERGY-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0222",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 302-1 / ESRS E1-5",
+    "Disclosure_Prompt": "State total renewable energy volume reported in sustainability disclosures.",
+    "Target_UOM": "MWh",
+    "Expected_Indicator_GT": "ENV-ENERGY-002"
+  },
+  {
+    "Item_Ref": "ESG-Q-0223",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 303-5 / BRSR P6-E3",
+    "Disclosure_Prompt": "State total water consumed in operations during the reporting year.",
+    "Target_UOM": "kilolitres",
+    "Expected_Indicator_GT": "ENV-WATER-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0224",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 303-3 / BRSR P6-E3",
+    "Disclosure_Prompt": "State water withdrawal volume across plants and campuses.",
+    "Target_UOM": "kilolitres",
+    "Expected_Indicator_GT": "ENV-WATER-002"
+  },
+  {
+    "Item_Ref": "ESG-Q-0225",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 306-3 / BRSR P6-E9",
+    "Disclosure_Prompt": "State total weight of waste generated in the fiscal year.",
+    "Target_UOM": "tonnes",
+    "Expected_Indicator_GT": "ENV-WASTE-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0226",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 306-4 / ESRS E5-5",
+    "Disclosure_Prompt": "State total recycled waste tonnage for the reporting period.",
+    "Target_UOM": "tonnes",
+    "Expected_Indicator_GT": "ENV-WASTE-002"
+  },
+  {
+    "Item_Ref": "ESG-Q-0227",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol / BRSR / IFRS S2",
+    "Disclosure_Prompt": "Report total GHG emissions across all three scopes in tonnes CO2e.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "CALC-KPI"
+  },
+  {
+    "Item_Ref": "ESG-Q-0228",
+    "ESG_Domain": "Social",
+    "Standard_Tag": "GRI 2-7 / BRSR Sec A-20",
+    "Disclosure_Prompt": "State total number of employees in the consolidated entity.",
+    "Target_UOM": "employees",
+    "Expected_Indicator_GT": "SOC-WORKFORCE-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0229",
+    "ESG_Domain": "Social",
+    "Standard_Tag": "GRI 405-1 / ESRS S1-9",
+    "Disclosure_Prompt": "State female representation percentage in annual ESG disclosure.",
+    "Target_UOM": "%",
+    "Expected_Indicator_GT": "SOC-DIVERSITY-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0230",
+    "ESG_Domain": "Social",
+    "Standard_Tag": "BRSR P3-E11 / GRI 403-9",
+    "Disclosure_Prompt": "State LTIFR safety rate for the fiscal year.",
+    "Target_UOM": "rate",
+    "Expected_Indicator_GT": "SOC-SAFETY-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0231",
+    "ESG_Domain": "Social",
+    "Standard_Tag": "GRI 404-1 / BRSR P3-E8",
+    "Disclosure_Prompt": "State training hours delivered to permanent workforce.",
+    "Target_UOM": "hours",
+    "Expected_Indicator_GT": "SOC-TRAINING-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0232",
+    "ESG_Domain": "Governance",
+    "Standard_Tag": "GRI 2-9 / ESRS 2 GOV-1",
+    "Disclosure_Prompt": "State percentage of non-executive independent directors.",
+    "Target_UOM": "%",
+    "Expected_Indicator_GT": "GOV-BOARD-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0233",
+    "ESG_Domain": "Governance",
+    "Standard_Tag": "BRSR P1-E4 / GRI 205-3",
+    "Disclosure_Prompt": "State number of confirmed corruption cases.",
+    "Target_UOM": "count",
+    "Expected_Indicator_GT": "GOV-ETHICS-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0234",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "IFRS S2 / PCAF",
+    "Disclosure_Prompt": "Disclose groundwater depletion index in high-water-stress basins using WRI Aqueduct 4.0.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "MISSING-SCOPE3-CAT15"
+  },
+  {
+    "Item_Ref": "ESG-Q-0235",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol Scope 1 / GRI 305-1",
+    "Disclosure_Prompt": "State Scope 1 emissions figure verified against source energy/fuel logs.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "ENV-EMISSIONS-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0236",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol Scope 2 Location / GRI 305-2",
+    "Disclosure_Prompt": "Provide location-based Scope 2 emissions used in consolidated inventory.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "ENV-EMISSIONS-002"
+  },
+  {
+    "Item_Ref": "ESG-Q-0237",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol Scope 2 Market / ESRS E1-6",
+    "Disclosure_Prompt": "Disclose market-based Scope 2 carbon footprint across operations.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "ENV-EMISSIONS-002M"
+  },
+  {
+    "Item_Ref": "ESG-Q-0238",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol Scope 3 / IFRS S2-29",
+    "Disclosure_Prompt": "Disclose Scope 3 indirect GHG emissions prior to supplier reductions.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "ENV-EMISSIONS-003"
+  },
+  {
+    "Item_Ref": "ESG-Q-0239",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 302-1 / BRSR P6-E1",
+    "Disclosure_Prompt": "Provide electricity usage disclosure for ESRS E1-5 energy mix.",
+    "Target_UOM": "MWh",
+    "Expected_Indicator_GT": "ENV-ENERGY-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0240",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 302-1 / ESRS E1-5",
+    "Disclosure_Prompt": "Provide solar and wind energy consumption total for the period.",
+    "Target_UOM": "MWh",
+    "Expected_Indicator_GT": "ENV-ENERGY-002"
+  },
+  {
+    "Item_Ref": "ESG-Q-0241",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 303-5 / BRSR P6-E3",
+    "Disclosure_Prompt": "Provide water usage figure for sustainability benchmarking.",
+    "Target_UOM": "kilolitres",
+    "Expected_Indicator_GT": "ENV-WATER-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0242",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 303-3 / BRSR P6-E3",
+    "Disclosure_Prompt": "Provide total water intake disclosure for water stress assessment.",
+    "Target_UOM": "kilolitres",
+    "Expected_Indicator_GT": "ENV-WATER-002"
+  },
+  {
+    "Item_Ref": "ESG-Q-0243",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 306-3 / BRSR P6-E9",
+    "Disclosure_Prompt": "Provide waste generated metric used to compute recycling rate.",
+    "Target_UOM": "tonnes",
+    "Expected_Indicator_GT": "ENV-WASTE-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0244",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 306-4 / ESRS E5-5",
+    "Disclosure_Prompt": "Provide recycled waste figure used in waste recycling rate calculation.",
+    "Target_UOM": "tonnes",
+    "Expected_Indicator_GT": "ENV-WASTE-002"
+  },
+  {
+    "Item_Ref": "ESG-Q-0245",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol / BRSR / IFRS S2",
+    "Disclosure_Prompt": "What is the combined carbon footprint (Scopes 1+2+3)?",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "CALC-KPI"
+  },
+  {
+    "Item_Ref": "ESG-Q-0246",
+    "ESG_Domain": "Social",
+    "Standard_Tag": "GRI 2-7 / BRSR Sec A-20",
+    "Disclosure_Prompt": "Provide workforce headcount disclosure.",
+    "Target_UOM": "employees",
+    "Expected_Indicator_GT": "SOC-WORKFORCE-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0247",
+    "ESG_Domain": "Social",
+    "Standard_Tag": "GRI 405-1 / ESRS S1-9",
+    "Disclosure_Prompt": "Provide diversity ratio of women in total headcount.",
+    "Target_UOM": "%",
+    "Expected_Indicator_GT": "SOC-DIVERSITY-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0248",
+    "ESG_Domain": "Social",
+    "Standard_Tag": "BRSR P3-E11 / GRI 403-9",
+    "Disclosure_Prompt": "Provide workplace injury frequency rate.",
+    "Target_UOM": "rate",
+    "Expected_Indicator_GT": "SOC-SAFETY-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0249",
+    "ESG_Domain": "Social",
+    "Standard_Tag": "GRI 404-1 / BRSR P3-E8",
+    "Disclosure_Prompt": "Provide employee training hours metric.",
+    "Target_UOM": "hours",
+    "Expected_Indicator_GT": "SOC-TRAINING-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0250",
+    "ESG_Domain": "Governance",
+    "Standard_Tag": "GRI 2-9 / ESRS 2 GOV-1",
+    "Disclosure_Prompt": "Provide board independence metric.",
+    "Target_UOM": "%",
+    "Expected_Indicator_GT": "GOV-BOARD-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0251",
+    "ESG_Domain": "Governance",
+    "Standard_Tag": "BRSR P1-E4 / GRI 205-3",
+    "Disclosure_Prompt": "Provide ethics complaints / anti-corruption incidents count.",
+    "Target_UOM": "count",
+    "Expected_Indicator_GT": "GOV-ETHICS-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0252",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "IFRS S2 / PCAF",
+    "Disclosure_Prompt": "Report annual R&D capital expenditure allocated exclusively to green hydrogen pilots.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "MISSING-SCOPE3-CAT15"
+  },
+  {
+    "Item_Ref": "ESG-Q-0253",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol Scope 1 / GRI 305-1",
+    "Disclosure_Prompt": "What are the gross Scope 1 GHG emissions reported prior to offsets?",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "ENV-EMISSIONS-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0254",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol Scope 2 Location / GRI 305-2",
+    "Disclosure_Prompt": "Report Scope 2 location-based emissions for BRSR Principle 6.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "ENV-EMISSIONS-002"
+  },
+  {
+    "Item_Ref": "ESG-Q-0255",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol Scope 2 Market / ESRS E1-6",
+    "Disclosure_Prompt": "Provide market-based Scope 2 figure used in total market-based GHG summation.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "ENV-EMISSIONS-002M"
+  },
+  {
+    "Item_Ref": "ESG-Q-0256",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol Scope 3 / IFRS S2-29",
+    "Disclosure_Prompt": "Provide Scope 3 value chain carbon total for CDP / investor questionnaire.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "ENV-EMISSIONS-003"
+  },
+  {
+    "Item_Ref": "ESG-Q-0257",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 302-1 / BRSR P6-E1",
+    "Disclosure_Prompt": "Report grid electricity consumption before on-site generation offsets.",
+    "Target_UOM": "MWh",
+    "Expected_Indicator_GT": "ENV-ENERGY-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0258",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 302-1 / ESRS E1-5",
+    "Disclosure_Prompt": "Disclose renewable power usage across global or plant operations.",
+    "Target_UOM": "MWh",
+    "Expected_Indicator_GT": "ENV-ENERGY-002"
+  },
+  {
+    "Item_Ref": "ESG-Q-0259",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 303-5 / BRSR P6-E3",
+    "Disclosure_Prompt": "Report water consumption metric for annual ESG questionnaire.",
+    "Target_UOM": "kilolitres",
+    "Expected_Indicator_GT": "ENV-WATER-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0260",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 303-3 / BRSR P6-E3",
+    "Disclosure_Prompt": "Report water withdrawal volume in the reporting cycle.",
+    "Target_UOM": "kilolitres",
+    "Expected_Indicator_GT": "ENV-WATER-002"
+  },
+  {
+    "Item_Ref": "ESG-Q-0261",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 306-3 / BRSR P6-E9",
+    "Disclosure_Prompt": "Report total non-hazardous and hazardous waste generated.",
+    "Target_UOM": "tonnes",
+    "Expected_Indicator_GT": "ENV-WASTE-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0262",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 306-4 / ESRS E5-5",
+    "Disclosure_Prompt": "Report total waste recycled across operations.",
+    "Target_UOM": "tonnes",
+    "Expected_Indicator_GT": "ENV-WASTE-002"
+  },
+  {
+    "Item_Ref": "ESG-Q-0263",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol / BRSR / IFRS S2",
+    "Disclosure_Prompt": "Calculate total greenhouse gas footprint from verified scope disclosures.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "CALC-KPI"
+  },
+  {
+    "Item_Ref": "ESG-Q-0264",
+    "ESG_Domain": "Social",
+    "Standard_Tag": "GRI 2-7 / BRSR Sec A-20",
+    "Disclosure_Prompt": "Report total permanent workforce figure.",
+    "Target_UOM": "employees",
+    "Expected_Indicator_GT": "SOC-WORKFORCE-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0265",
+    "ESG_Domain": "Social",
+    "Standard_Tag": "GRI 405-1 / ESRS S1-9",
+    "Disclosure_Prompt": "Report share of female talent in the company.",
+    "Target_UOM": "%",
+    "Expected_Indicator_GT": "SOC-DIVERSITY-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0266",
+    "ESG_Domain": "Social",
+    "Standard_Tag": "BRSR P3-E11 / GRI 403-9",
+    "Disclosure_Prompt": "Report occupational safety LTIFR.",
+    "Target_UOM": "rate",
+    "Expected_Indicator_GT": "SOC-SAFETY-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0267",
+    "ESG_Domain": "Social",
+    "Standard_Tag": "GRI 404-1 / BRSR P3-E8",
+    "Disclosure_Prompt": "Report total hours of employee training.",
+    "Target_UOM": "hours",
+    "Expected_Indicator_GT": "SOC-TRAINING-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0268",
+    "ESG_Domain": "Governance",
+    "Standard_Tag": "GRI 2-9 / ESRS 2 GOV-1",
+    "Disclosure_Prompt": "Report independent director share on Board.",
+    "Target_UOM": "%",
+    "Expected_Indicator_GT": "GOV-BOARD-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0269",
+    "ESG_Domain": "Governance",
+    "Standard_Tag": "BRSR P1-E4 / GRI 205-3",
+    "Disclosure_Prompt": "Report anti-corruption breach count.",
+    "Target_UOM": "count",
+    "Expected_Indicator_GT": "GOV-ETHICS-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0270",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "IFRS S2 / PCAF",
+    "Disclosure_Prompt": "Provide number of collective bargaining agreements renegotiated across European subsidiaries.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "MISSING-SCOPE3-CAT15"
+  },
+  {
+    "Item_Ref": "ESG-Q-0271",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol Scope 1 / GRI 305-1",
+    "Disclosure_Prompt": "Enter total Scope 1 direct emissions under ESRS E1-6.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "ENV-EMISSIONS-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0272",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol Scope 2 Location / GRI 305-2",
+    "Disclosure_Prompt": "What is the facility/consolidated Scope 2 location-based GHG disclosure?",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "ENV-EMISSIONS-002"
+  },
+  {
+    "Item_Ref": "ESG-Q-0273",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol Scope 2 Market / ESRS E1-6",
+    "Disclosure_Prompt": "Report Scope 2 market-based emissions for ISSB IFRS S2.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "ENV-EMISSIONS-002M"
+  },
+  {
+    "Item_Ref": "ESG-Q-0274",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol Scope 3 / IFRS S2-29",
+    "Disclosure_Prompt": "What is the verified or reported Scope 3 emissions total?",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "ENV-EMISSIONS-003"
+  },
+  {
+    "Item_Ref": "ESG-Q-0275",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 302-1 / BRSR P6-E1",
+    "Disclosure_Prompt": "Disclose total electricity purchased from utility providers.",
+    "Target_UOM": "MWh",
+    "Expected_Indicator_GT": "ENV-ENERGY-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0276",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 302-1 / ESRS E1-5",
+    "Disclosure_Prompt": "Report renewable energy MWh included in IFRS S2 transition metrics.",
+    "Target_UOM": "MWh",
+    "Expected_Indicator_GT": "ENV-ENERGY-002"
+  },
+  {
+    "Item_Ref": "ESG-Q-0277",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 303-5 / BRSR P6-E3",
+    "Disclosure_Prompt": "Disclose net water consumption across active facilities.",
+    "Target_UOM": "kilolitres",
+    "Expected_Indicator_GT": "ENV-WATER-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0278",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 303-3 / BRSR P6-E3",
+    "Disclosure_Prompt": "Disclose total water withdrawn from municipal and natural sources.",
+    "Target_UOM": "kilolitres",
+    "Expected_Indicator_GT": "ENV-WATER-002"
+  },
+  {
+    "Item_Ref": "ESG-Q-0279",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 306-3 / BRSR P6-E9",
+    "Disclosure_Prompt": "Disclose aggregate waste generation in tonnes.",
+    "Target_UOM": "tonnes",
+    "Expected_Indicator_GT": "ENV-WASTE-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0280",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 306-4 / ESRS E5-5",
+    "Disclosure_Prompt": "Disclose waste diverted from incineration/landfill in tonnes.",
+    "Target_UOM": "tonnes",
+    "Expected_Indicator_GT": "ENV-WASTE-002"
+  },
+  {
+    "Item_Ref": "ESG-Q-0281",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol / BRSR / IFRS S2",
+    "Disclosure_Prompt": "Provide renewable energy share % derived from renewable and total electricity MWh.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "CALC-KPI"
+  },
+  {
+    "Item_Ref": "ESG-Q-0282",
+    "ESG_Domain": "Social",
+    "Standard_Tag": "GRI 2-7 / BRSR Sec A-20",
+    "Disclosure_Prompt": "Disclose overall employee headcount.",
+    "Target_UOM": "employees",
+    "Expected_Indicator_GT": "SOC-WORKFORCE-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0283",
+    "ESG_Domain": "Social",
+    "Standard_Tag": "GRI 405-1 / ESRS S1-9",
+    "Disclosure_Prompt": "Disclose women in workforce (%) for social pillar assessment.",
+    "Target_UOM": "%",
+    "Expected_Indicator_GT": "SOC-DIVERSITY-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0284",
+    "ESG_Domain": "Social",
+    "Standard_Tag": "BRSR P3-E11 / GRI 403-9",
+    "Disclosure_Prompt": "Disclose employee LTIFR performance.",
+    "Target_UOM": "rate",
+    "Expected_Indicator_GT": "SOC-SAFETY-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0285",
+    "ESG_Domain": "Social",
+    "Standard_Tag": "GRI 404-1 / BRSR P3-E8",
+    "Disclosure_Prompt": "Disclose employee skill development hours.",
+    "Target_UOM": "hours",
+    "Expected_Indicator_GT": "SOC-TRAINING-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0286",
+    "ESG_Domain": "Governance",
+    "Standard_Tag": "GRI 2-9 / ESRS 2 GOV-1",
+    "Disclosure_Prompt": "Disclose board independence %.",
+    "Target_UOM": "%",
+    "Expected_Indicator_GT": "GOV-BOARD-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0287",
+    "ESG_Domain": "Governance",
+    "Standard_Tag": "BRSR P1-E4 / GRI 205-3",
+    "Disclosure_Prompt": "Disclose confirmed corruption incidents.",
+    "Target_UOM": "count",
+    "Expected_Indicator_GT": "GOV-ETHICS-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0288",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "IFRS S2 / PCAF",
+    "Disclosure_Prompt": "Disclose nitrogen oxide (NOx) and sulfur oxide (SOx) stack emissions in kilograms.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "MISSING-SCOPE3-CAT15"
+  },
+  {
+    "Item_Ref": "ESG-Q-0289",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol Scope 1 / GRI 305-1",
+    "Disclosure_Prompt": "Provide Scope 1 GHG total for inclusion in investor ESG rating response.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "ENV-EMISSIONS-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0290",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol Scope 2 Location / GRI 305-2",
+    "Disclosure_Prompt": "Disclose Scope 2 emissions calculated from grid electricity MWh.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "ENV-EMISSIONS-002"
+  },
+  {
+    "Item_Ref": "ESG-Q-0291",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol Scope 2 Market / ESRS E1-6",
+    "Disclosure_Prompt": "Indicate market-based indirect emissions from imported power/heat.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "ENV-EMISSIONS-002M"
+  },
+  {
+    "Item_Ref": "ESG-Q-0292",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol Scope 3 / IFRS S2-29",
+    "Disclosure_Prompt": "Specify Scope 3 emissions summed into total corporate GHG footprint.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "ENV-EMISSIONS-003"
+  },
+  {
+    "Item_Ref": "ESG-Q-0293",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 302-1 / BRSR P6-E1",
+    "Disclosure_Prompt": "Specify annual electricity consumption in normalized MWh.",
+    "Target_UOM": "MWh",
+    "Expected_Indicator_GT": "ENV-ENERGY-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0294",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 302-1 / ESRS E1-5",
+    "Disclosure_Prompt": "Specify renewable energy consumed during the reporting cycle.",
+    "Target_UOM": "MWh",
+    "Expected_Indicator_GT": "ENV-ENERGY-002"
+  },
+  {
+    "Item_Ref": "ESG-Q-0295",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 303-5 / BRSR P6-E3",
+    "Disclosure_Prompt": "Specify annual water consumption volume in m3 / kilolitres.",
+    "Target_UOM": "kilolitres",
+    "Expected_Indicator_GT": "ENV-WATER-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0296",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 303-3 / BRSR P6-E3",
+    "Disclosure_Prompt": "Specify total water withdrawal figure in kilolitres.",
+    "Target_UOM": "kilolitres",
+    "Expected_Indicator_GT": "ENV-WATER-002"
+  },
+  {
+    "Item_Ref": "ESG-Q-0297",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 306-3 / BRSR P6-E9",
+    "Disclosure_Prompt": "Specify annual waste generated across business units.",
+    "Target_UOM": "tonnes",
+    "Expected_Indicator_GT": "ENV-WASTE-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0298",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 306-4 / ESRS E5-5",
+    "Disclosure_Prompt": "Specify annual recycled waste weight in metric tonnes.",
+    "Target_UOM": "tonnes",
+    "Expected_Indicator_GT": "ENV-WASTE-002"
+  },
+  {
+    "Item_Ref": "ESG-Q-0299",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol / BRSR / IFRS S2",
+    "Disclosure_Prompt": "Disclose waste recycling rate % derived from recycled vs generated waste.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "CALC-KPI"
+  },
+  {
+    "Item_Ref": "ESG-Q-0300",
+    "ESG_Domain": "Social",
+    "Standard_Tag": "GRI 2-7 / BRSR Sec A-20",
+    "Disclosure_Prompt": "Specify total FTE / employees across operations.",
+    "Target_UOM": "employees",
+    "Expected_Indicator_GT": "SOC-WORKFORCE-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0301",
+    "ESG_Domain": "Social",
+    "Standard_Tag": "GRI 405-1 / ESRS S1-9",
+    "Disclosure_Prompt": "Specify female employee percentage.",
+    "Target_UOM": "%",
+    "Expected_Indicator_GT": "SOC-DIVERSITY-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0302",
+    "ESG_Domain": "Social",
+    "Standard_Tag": "BRSR P3-E11 / GRI 403-9",
+    "Disclosure_Prompt": "Specify lost time injury frequency metric.",
+    "Target_UOM": "rate",
+    "Expected_Indicator_GT": "SOC-SAFETY-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0303",
+    "ESG_Domain": "Social",
+    "Standard_Tag": "GRI 404-1 / BRSR P3-E8",
+    "Disclosure_Prompt": "Specify workforce training hours.",
+    "Target_UOM": "hours",
+    "Expected_Indicator_GT": "SOC-TRAINING-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0304",
+    "ESG_Domain": "Governance",
+    "Standard_Tag": "GRI 2-9 / ESRS 2 GOV-1",
+    "Disclosure_Prompt": "Specify Board independence percentage.",
+    "Target_UOM": "%",
+    "Expected_Indicator_GT": "GOV-BOARD-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0305",
+    "ESG_Domain": "Governance",
+    "Standard_Tag": "BRSR P1-E4 / GRI 205-3",
+    "Disclosure_Prompt": "Specify anti-corruption incident count.",
+    "Target_UOM": "count",
+    "Expected_Indicator_GT": "GOV-ETHICS-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0306",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "IFRS S2 / PCAF",
+    "Disclosure_Prompt": "Report Scope 3 Category 12 end-of-life treatment emissions for retired hardware.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "MISSING-SCOPE3-CAT15"
+  },
+  {
+    "Item_Ref": "ESG-Q-0307",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol Scope 1 / GRI 305-1",
+    "Disclosure_Prompt": "Specify Scope 1 direct CO2e emissions used for intensity denominator calculation.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "ENV-EMISSIONS-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0308",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol Scope 2 Location / GRI 305-2",
+    "Disclosure_Prompt": "Provide verified Scope 2 location-based greenhouse gas total.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "ENV-EMISSIONS-002"
+  },
+  {
+    "Item_Ref": "ESG-Q-0309",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol Scope 2 Market / ESRS E1-6",
+    "Disclosure_Prompt": "What is the market-based Scope 2 GHG metric for the reporting period?",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "ENV-EMISSIONS-002M"
+  },
+  {
+    "Item_Ref": "ESG-Q-0310",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol Scope 3 / IFRS S2-29",
+    "Disclosure_Prompt": "Report Scope 3 GHG emissions for the annual reporting period.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "ENV-EMISSIONS-003"
+  },
+  {
+    "Item_Ref": "ESG-Q-0311",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 302-1 / BRSR P6-E1",
+    "Disclosure_Prompt": "How much electricity did the organization consume in the reporting year?",
+    "Target_UOM": "MWh",
+    "Expected_Indicator_GT": "ENV-ENERGY-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0312",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 302-1 / ESRS E1-5",
+    "Disclosure_Prompt": "How much green/clean electricity did the company consume?",
+    "Target_UOM": "MWh",
+    "Expected_Indicator_GT": "ENV-ENERGY-002"
+  },
+  {
+    "Item_Ref": "ESG-Q-0313",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 303-5 / BRSR P6-E3",
+    "Disclosure_Prompt": "How much water was consumed by company operations?",
+    "Target_UOM": "kilolitres",
+    "Expected_Indicator_GT": "ENV-WATER-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0314",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 303-3 / BRSR P6-E3",
+    "Disclosure_Prompt": "How much water was withdrawn by the organization?",
+    "Target_UOM": "kilolitres",
+    "Expected_Indicator_GT": "ENV-WATER-002"
+  },
+  {
+    "Item_Ref": "ESG-Q-0315",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 306-3 / BRSR P6-E9",
+    "Disclosure_Prompt": "How much waste was generated by the company?",
+    "Target_UOM": "tonnes",
+    "Expected_Indicator_GT": "ENV-WASTE-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0316",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GRI 306-4 / ESRS E5-5",
+    "Disclosure_Prompt": "How much waste did the organization recycle?",
+    "Target_UOM": "tonnes",
+    "Expected_Indicator_GT": "ENV-WASTE-002"
+  },
+  {
+    "Item_Ref": "ESG-Q-0317",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "GHG Protocol / BRSR / IFRS S2",
+    "Disclosure_Prompt": "Report aggregate Scope 1, 2, and 3 emissions total.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "CALC-KPI"
+  },
+  {
+    "Item_Ref": "ESG-Q-0318",
+    "ESG_Domain": "Social",
+    "Standard_Tag": "GRI 2-7 / BRSR Sec A-20",
+    "Disclosure_Prompt": "How many employees does the organization employ?",
+    "Target_UOM": "employees",
+    "Expected_Indicator_GT": "SOC-WORKFORCE-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0319",
+    "ESG_Domain": "Social",
+    "Standard_Tag": "GRI 405-1 / ESRS S1-9",
+    "Disclosure_Prompt": "How high is female representation in the workforce?",
+    "Target_UOM": "%",
+    "Expected_Indicator_GT": "SOC-DIVERSITY-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0320",
+    "ESG_Domain": "Social",
+    "Standard_Tag": "BRSR P3-E11 / GRI 403-9",
+    "Disclosure_Prompt": "What is the company's safety LTIFR?",
+    "Target_UOM": "rate",
+    "Expected_Indicator_GT": "SOC-SAFETY-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0321",
+    "ESG_Domain": "Social",
+    "Standard_Tag": "GRI 404-1 / BRSR P3-E8",
+    "Disclosure_Prompt": "How many hours of training did employees complete?",
+    "Target_UOM": "hours",
+    "Expected_Indicator_GT": "SOC-TRAINING-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0322",
+    "ESG_Domain": "Governance",
+    "Standard_Tag": "GRI 2-9 / ESRS 2 GOV-1",
+    "Disclosure_Prompt": "How independent is the Board of Directors (%)?",
+    "Target_UOM": "%",
+    "Expected_Indicator_GT": "GOV-BOARD-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0323",
+    "ESG_Domain": "Governance",
+    "Standard_Tag": "BRSR P1-E4 / GRI 205-3",
+    "Disclosure_Prompt": "How many bribery/corruption incidents occurred?",
+    "Target_UOM": "count",
+    "Expected_Indicator_GT": "GOV-ETHICS-001"
+  },
+  {
+    "Item_Ref": "ESG-Q-0324",
+    "ESG_Domain": "Environmental",
+    "Standard_Tag": "IFRS S2 / PCAF",
+    "Disclosure_Prompt": "Provide percentage of Tier-1 suppliers with validated SBTi near-term targets.",
+    "Target_UOM": "tonnes CO2e",
+    "Expected_Indicator_GT": "MISSING-SCOPE3-CAT15"
+  },
+  {
+    "Item_Ref": "ESG-Q-0325",
+    "ESG_Domain": "Governance / Value Chain",
+    "Standard_Tag": "ESRS / IFRS S2",
+    "Disclosure_Prompt": "Disclose hazardous electronic waste exported across Basel Convention borders.",
+    "Target_UOM": "varies",
+    "Expected_Indicator_GT": "MISSING-DISCLOSURE"
+  },
+  {
+    "Item_Ref": "ESG-Q-0326",
+    "ESG_Domain": "Governance / Value Chain",
+    "Standard_Tag": "ESRS / IFRS S2",
+    "Disclosure_Prompt": "Report average supplier payment terms in days for micro and small enterprises (MSMEs).",
+    "Target_UOM": "varies",
+    "Expected_Indicator_GT": "MISSING-DISCLOSURE"
+  },
+  {
+    "Item_Ref": "ESG-Q-0327",
+    "ESG_Domain": "Governance / Value Chain",
+    "Standard_Tag": "ESRS / IFRS S2",
+    "Disclosure_Prompt": "Provide biodiversity net-gain acreage restored around mining or manufacturing sites.",
+    "Target_UOM": "varies",
+    "Expected_Indicator_GT": "MISSING-DISCLOSURE"
+  },
+  {
+    "Item_Ref": "ESG-Q-0328",
+    "ESG_Domain": "Governance / Value Chain",
+    "Standard_Tag": "ESRS / IFRS S2",
+    "Disclosure_Prompt": "Disclose Scope 1 fugitive refrigerant (HFC-134a / R-410A) leakages separately in kg.",
+    "Target_UOM": "varies",
+    "Expected_Indicator_GT": "MISSING-DISCLOSURE"
+  },
+  {
+    "Item_Ref": "ESG-Q-0329",
+    "ESG_Domain": "Governance / Value Chain",
+    "Standard_Tag": "ESRS / IFRS S2",
+    "Disclosure_Prompt": "Report percentage of fleet vehicles transitioned to zero-emission battery electric drivetrains.",
+    "Target_UOM": "varies",
+    "Expected_Indicator_GT": "MISSING-DISCLOSURE"
+  },
+  {
+    "Item_Ref": "ESG-Q-0330",
+    "ESG_Domain": "Governance / Value Chain",
+    "Standard_Tag": "ESRS / IFRS S2",
+    "Disclosure_Prompt": "Provide third-party ISO 14064-3 limited assurance fee paid during the fiscal year.",
+    "Target_UOM": "varies",
+    "Expected_Indicator_GT": "MISSING-DISCLOSURE"
+  },
+  {
+    "Item_Ref": "ESG-Q-0331",
+    "ESG_Domain": "Governance / Value Chain",
+    "Standard_Tag": "ESRS / IFRS S2",
+    "Disclosure_Prompt": "Disclose number of cyber-physical operational technology incidents affecting environmental controls.",
+    "Target_UOM": "varies",
+    "Expected_Indicator_GT": "MISSING-DISCLOSURE"
+  },
+  {
+    "Item_Ref": "ESG-Q-0332",
+    "ESG_Domain": "Governance / Value Chain",
+    "Standard_Tag": "ESRS / IFRS S2",
+    "Disclosure_Prompt": "Report annual spend on community climate resilience adaptation grants.",
+    "Target_UOM": "varies",
+    "Expected_Indicator_GT": "MISSING-DISCLOSURE"
+  },
+  {
+    "Item_Ref": "ESG-Q-0333",
+    "ESG_Domain": "Governance / Value Chain",
+    "Standard_Tag": "ESRS / IFRS S2",
+    "Disclosure_Prompt": "Provide lifecycle carbon footprint of flagship product SKU per functional unit.",
+    "Target_UOM": "varies",
+    "Expected_Indicator_GT": "MISSING-DISCLOSURE"
+  },
+  {
+    "Item_Ref": "ESG-Q-0334",
+    "ESG_Domain": "Governance / Value Chain",
+    "Standard_Tag": "ESRS / IFRS S2",
+    "Disclosure_Prompt": "Disclose proportion of taxonomy-aligned CapEx under EU Taxonomy Article 8.",
+    "Target_UOM": "varies",
+    "Expected_Indicator_GT": "MISSING-DISCLOSURE"
+  },
+  {
+    "Item_Ref": "ESG-Q-0335",
+    "ESG_Domain": "Governance / Value Chain",
+    "Standard_Tag": "ESRS / IFRS S2",
+    "Disclosure_Prompt": "Report total methane (CH4) flaring volumes across upstream assets.",
+    "Target_UOM": "varies",
+    "Expected_Indicator_GT": "MISSING-DISCLOSURE"
+  },
+  {
+    "Item_Ref": "ESG-Q-0336",
+    "ESG_Domain": "Governance / Value Chain",
+    "Standard_Tag": "ESRS / IFRS S2",
+    "Disclosure_Prompt": "Provide number of indigenous land consultation hearings held during site expansion.",
+    "Target_UOM": "varies",
+    "Expected_Indicator_GT": "MISSING-DISCLOSURE"
+  },
+  {
+    "Item_Ref": "ESG-Q-0337",
+    "ESG_Domain": "Governance / Value Chain",
+    "Standard_Tag": "ESRS / IFRS S2",
+    "Disclosure_Prompt": "Disclose percentage of revenue derived from circular product-as-a-service contracts.",
+    "Target_UOM": "varies",
+    "Expected_Indicator_GT": "MISSING-DISCLOSURE"
+  },
+  {
+    "Item_Ref": "ESG-Q-0338",
+    "ESG_Domain": "Governance / Value Chain",
+    "Standard_Tag": "ESRS / IFRS S2",
+    "Disclosure_Prompt": "Report total hazardous chemical substances of very high concern (SVHC) phased out.",
+    "Target_UOM": "varies",
+    "Expected_Indicator_GT": "MISSING-DISCLOSURE"
+  },
+  {
+    "Item_Ref": "ESG-Q-0339",
+    "ESG_Domain": "Governance / Value Chain",
+    "Standard_Tag": "ESRS / IFRS S2",
+    "Disclosure_Prompt": "Provide Scope 3 Category 4 upstream freight emissions split by maritime vs air mode.",
+    "Target_UOM": "varies",
+    "Expected_Indicator_GT": "MISSING-DISCLOSURE"
+  },
+  {
+    "Item_Ref": "ESG-Q-0340",
+    "ESG_Domain": "Governance / Value Chain",
+    "Standard_Tag": "ESRS / IFRS S2",
+    "Disclosure_Prompt": "Disclose board director attendance rate across dedicated ESG committee meetings.",
+    "Target_UOM": "varies",
+    "Expected_Indicator_GT": "MISSING-DISCLOSURE"
+  },
+  {
+    "Item_Ref": "ESG-Q-0341",
+    "ESG_Domain": "Governance / Value Chain",
+    "Standard_Tag": "ESRS / IFRS S2",
+    "Disclosure_Prompt": "Report number of human rights impact assessments completed in high-risk jurisdictions.",
+    "Target_UOM": "varies",
+    "Expected_Indicator_GT": "MISSING-DISCLOSURE"
+  },
+  {
+    "Item_Ref": "ESG-Q-0342",
+    "ESG_Domain": "Governance / Value Chain",
+    "Standard_Tag": "ESRS / IFRS S2",
+    "Disclosure_Prompt": "Provide water withdrawal intensity per million USD of operating revenue.",
+    "Target_UOM": "varies",
+    "Expected_Indicator_GT": "MISSING-DISCLOSURE"
+  },
+  {
+    "Item_Ref": "ESG-Q-0343",
+    "ESG_Domain": "Governance / Value Chain",
+    "Standard_Tag": "ESRS / IFRS S2",
+    "Disclosure_Prompt": "Disclose total verified carbon removal credits retired via direct air capture.",
+    "Target_UOM": "varies",
+    "Expected_Indicator_GT": "MISSING-DISCLOSURE"
+  },
+  {
+    "Item_Ref": "ESG-Q-0344",
+    "ESG_Domain": "Governance / Value Chain",
+    "Standard_Tag": "ESRS / IFRS S2",
+    "Disclosure_Prompt": "Report employee parental leave retention rate after 12 months.",
+    "Target_UOM": "varies",
+    "Expected_Indicator_GT": "MISSING-DISCLOSURE"
+  },
+  {
+    "Item_Ref": "ESG-Q-0345",
+    "ESG_Domain": "Governance / Value Chain",
+    "Standard_Tag": "ESRS / IFRS S2",
+    "Disclosure_Prompt": "Provide percentage of cloud workloads running in 24/7 carbon-free energy regions.",
+    "Target_UOM": "varies",
+    "Expected_Indicator_GT": "MISSING-DISCLOSURE"
+  },
+  {
+    "Item_Ref": "ESG-Q-0346",
+    "ESG_Domain": "Governance / Value Chain",
+    "Standard_Tag": "ESRS / IFRS S2",
+    "Disclosure_Prompt": "Disclose total environmental fines and non-monetary sanctions exceeding $10,000.",
+    "Target_UOM": "varies",
+    "Expected_Indicator_GT": "MISSING-DISCLOSURE"
+  },
+  {
+    "Item_Ref": "ESG-Q-0347",
+    "ESG_Domain": "Governance / Value Chain",
+    "Standard_Tag": "ESRS / IFRS S2",
+    "Disclosure_Prompt": "Report Scope 3 Category 7 employee commuting mode split survey results.",
+    "Target_UOM": "varies",
+    "Expected_Indicator_GT": "MISSING-DISCLOSURE"
+  },
+  {
+    "Item_Ref": "ESG-Q-0348",
+    "ESG_Domain": "Governance / Value Chain",
+    "Standard_Tag": "ESRS / IFRS S2",
+    "Disclosure_Prompt": "Provide number of Tier-1 suppliers terminated due to child or forced labor findings.",
+    "Target_UOM": "varies",
+    "Expected_Indicator_GT": "MISSING-DISCLOSURE"
+  },
+  {
+    "Item_Ref": "ESG-Q-0349",
+    "ESG_Domain": "Governance / Value Chain",
+    "Standard_Tag": "ESRS / IFRS S2",
+    "Disclosure_Prompt": "Disclose annual thermal coal power procurement exposure in MWh.",
+    "Target_UOM": "varies",
+    "Expected_Indicator_GT": "MISSING-DISCLOSURE"
+  },
+  {
+    "Item_Ref": "ESG-Q-0350",
+    "ESG_Domain": "Governance / Value Chain",
+    "Standard_Tag": "ESRS / IFRS S2",
+    "Disclosure_Prompt": "Report percentage of packaging certified under FSC or PEFC chain-of-custody.",
+    "Target_UOM": "varies",
+    "Expected_Indicator_GT": "MISSING-DISCLOSURE"
+  },
+  {
+    "Item_Ref": "ESG-Q-0351",
+    "ESG_Domain": "Governance / Value Chain",
+    "Standard_Tag": "ESRS / IFRS S2",
+    "Disclosure_Prompt": "Provide average annual contractor safety training hours per worker.",
+    "Target_UOM": "varies",
+    "Expected_Indicator_GT": "MISSING-DISCLOSURE"
+  },
+  {
+    "Item_Ref": "ESG-Q-0352",
+    "ESG_Domain": "Governance / Value Chain",
+    "Standard_Tag": "ESRS / IFRS S2",
+    "Disclosure_Prompt": "Disclose net-zero transition plan interim 2030 target baseline year adjustments.",
+    "Target_UOM": "varies",
+    "Expected_Indicator_GT": "MISSING-DISCLOSURE"
+  },
+  {
+    "Item_Ref": "ESG-Q-0353",
+    "ESG_Domain": "Governance / Value Chain",
+    "Standard_Tag": "ESRS / IFRS S2",
+    "Disclosure_Prompt": "Report percentage of facilities certified under ISO 50001 energy management.",
+    "Target_UOM": "varies",
+    "Expected_Indicator_GT": "MISSING-DISCLOSURE"
+  },
+  {
+    "Item_Ref": "ESG-Q-0354",
+    "ESG_Domain": "Governance / Value Chain",
+    "Standard_Tag": "ESRS / IFRS S2",
+    "Disclosure_Prompt": "Provide total non-recycled landfill waste disposal cost in reporting currency.",
+    "Target_UOM": "varies",
+    "Expected_Indicator_GT": "MISSING-DISCLOSURE"
+  },
+  {
+    "Item_Ref": "ESG-Q-0355",
+    "ESG_Domain": "Governance / Value Chain",
+    "Standard_Tag": "ESRS / IFRS S2",
+    "Disclosure_Prompt": "Disclose board cyber and AI governance charter review dates.",
+    "Target_UOM": "varies",
+    "Expected_Indicator_GT": "MISSING-DISCLOSURE"
+  },
+  {
+    "Item_Ref": "ESG-Q-0356",
+    "ESG_Domain": "Governance / Value Chain",
+    "Standard_Tag": "ESRS / IFRS S2",
+    "Disclosure_Prompt": "Report Scope 3 Category 1 purchased capital goods emissions separately.",
+    "Target_UOM": "varies",
+    "Expected_Indicator_GT": "MISSING-DISCLOSURE"
+  },
+  {
+    "Item_Ref": "ESG-Q-0357",
+    "ESG_Domain": "Governance / Value Chain",
+    "Standard_Tag": "ESRS / IFRS S2",
+    "Disclosure_Prompt": "Provide number of workplace ergonomics audits conducted across distribution hubs.",
+    "Target_UOM": "varies",
+    "Expected_Indicator_GT": "MISSING-DISCLOSURE"
+  },
+  {
+    "Item_Ref": "ESG-Q-0358",
+    "ESG_Domain": "Governance / Value Chain",
+    "Standard_Tag": "ESRS / IFRS S2",
+    "Disclosure_Prompt": "Disclose aggregate renewable energy Power Purchase Agreement (PPA) contracted capacity in MW.",
+    "Target_UOM": "varies",
+    "Expected_Indicator_GT": "MISSING-DISCLOSURE"
+  },
+  {
+    "Item_Ref": "ESG-Q-0359",
+    "ESG_Domain": "Governance / Value Chain",
+    "Standard_Tag": "ESRS / IFRS S2",
+    "Disclosure_Prompt": "Report percentage of total debt linked to sustainability-linked loan KPIs.",
+    "Target_UOM": "varies",
+    "Expected_Indicator_GT": "MISSING-DISCLOSURE"
+  },
+  {
+    "Item_Ref": "ESG-Q-0360",
+    "ESG_Domain": "Governance / Value Chain",
+    "Standard_Tag": "ESRS / IFRS S2",
+    "Disclosure_Prompt": "Provide ozone-depleting substance (ODS) emissions in CFC-11 equivalents.",
+    "Target_UOM": "varies",
+    "Expected_Indicator_GT": "MISSING-DISCLOSURE"
+  }
+]

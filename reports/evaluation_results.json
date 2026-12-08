@@ -1,0 +1,175 @@
+{
+  "microsoft_benchmark": {
+    "dataset": "Microsoft 2024 Environmental Data Fact Sheet (FY23)",
+    "extraction_accuracy_pct": 100.0,
+    "extraction_matched": "10/10",
+    "extraction_details": [
+      {
+        "indicator": "ENV-EMISSIONS-001",
+        "expected": "144960.0 tonnes CO2e",
+        "matched": true,
+        "candidates": [
+          "144960.0 tonnes CO2e",
+          "3.0 tonnes CO2e",
+          "1.0 tonnes CO2e",
+          "49.0 tonnes CO2e",
+          "0.0 tonnes CO2e",
+          "63.0 tonnes CO2e",
+          "292.0 tonnes CO2e",
+          "52087.0 tonnes CO2e",
+          "52.0 tonnes CO2e"
+        ]
+      },
+      {
+        "indicator": "ENV-EMISSIONS-002",
+        "expected": "8077403.0 tonnes CO2e",
+        "matched": true,
+        "candidates": [
+          "8077403.0 tonnes CO2e",
+          "8034943.0 tonnes CO2e",
+          "515.0 tonnes CO2e",
+          "99.0 tonnes CO2e",
+          "390884.0 tonnes CO2e",
+          "23.0 tonnes CO2e",
+          "6.0 tonnes CO2e",
+          "571.0 tonnes CO2e",
+          "1679.0 tonnes CO2e"
+        ]
+      },
+      {
+        "indicator": "ENV-EMISSIONS-002M",
+        "expected": "393134.0 tonnes CO2e",
+        "matched": true,
+        "candidates": [
+          "393134.0 tonnes CO2e"
+        ]
+      },
+      {
+        "indicator": "ENV-EMISSIONS-003",
+        "expected": "16624000.0 tonnes CO2e",
+        "matched": true,
+        "candidates": [
+          "16624000.0 tonnes CO2e"
+        ]
+      },
+      {
+        "indicator": "ENV-ENERGY-001",
+        "expected": "23567502.0 MWh",
+        "matched": true,
+        "candidates": [
+          "23567502.0 MWh"
+        ]
+      },
+      {
+        "indicator": "ENV-ENERGY-002",
+        "expected": "23567502.0 MWh",
+        "matched": true,
+        "candidates": [
+          "23567502.0 MWh",
+          "23564161.0 MWh",
+          "3341.0 MWh",
+          "59.0 %",
+          "440366.0 MWh"
+        ]
+      },
+      {
+        "indicator": "ENV-WATER-001",
+        "expected": "7844000.0 kilolitres",
+        "matched": true,
+        "candidates": [
+          "7844000.0 kilolitres",
+          "2463000.0 kilolitres"
+        ]
+      },
+      {
+        "indicator": "ENV-WATER-002",
+        "expected": "12951000.0 kilolitres",
+        "matched": true,
+        "candidates": [
+          "12951000.0 kilolitres",
+          "2971000.0 kilolitres"
+        ]
+      },
+      {
+        "indicator": "ENV-WASTE-001",
+        "expected": "36392.0 tonnes",
+        "matched": true,
+        "candidates": [
+          "100.0 %",
+          "10.0 None",
+          "36392.0 tonnes"
+        ]
+      },
+      {
+        "indicator": "ENV-WASTE-002",
+        "expected": "24663.0 tonnes",
+        "matched": true,
+        "candidates": [
+          "10.0 None",
+          "24663.0 tonnes"
+        ]
+      }
+    ],
+    "autofill_360_accuracy_pct": 83.33,
+    "autofill_360_latency_sec": 0.161,
+    "evidence_coverage_pct": 98.48,
+    "validation_pass_rate_pct": 100.0,
+    "calculation_summary": {
+      "scope_1": 144960.0,
+      "scope_2_location": 8077403.0,
+      "scope_2_market": 393134.0,
+      "scope_3": 16624000.0,
+      "total_location_based": 24846363.0,
+      "total_market_based": 17162094.0,
+      "intensity_kpis": {
+        "renewable_energy_share_pct": 98.1657,
+        "waste_recycling_rate_pct": 67.7704,
+        "scope_1_plus_2_location_tco2e": 8222363.0,
+        "ghg_intensity_per_musd_revenue": 38.8003
+      }
+    },
+    "verification_summary": {
+      "total": 36,
+      "verified": 4,
+      "conflicts": 13
+    },
+    "compliance_summary": {
+      "compliant": 1,
+      "missing_disclosure": 3,
+      "non_compliance": 4,
+      "not_applicable": 3
+    }
+  },
+  "multiformat_and_stress_test": {
+    "multiformat_extraction": {
+      "xlsx_sheets": 2,
+      "hidden_sheets_read": 1,
+      "ocr_used": true,
+      "ocr_text_preview": " | --- Page 1 --- | SCANNED | - SOLAR | ENERGY | INVOICE | METER | Company: Horizon | Ltd | CleanTech | Reporting year: 2 | 2025 | Renewable",
+      "total_mapped_metrics": 18,
+      "conflicts_detected": 4,
+      "conflict_types": [
+        "boundary_mismatch",
+        "actual_vs_estimated",
+        "value_discrepancy",
+        "value_discrepancy"
+      ],
+      "rag_duplicates_suppressed": 0
+    },
+    "stress_test_1000": {
+      "total_questions": 1000,
+      "detected_columns": {
+        "question_id": "QID",
+        "question_text": "Metric_Requested",
+        "section": "Pillar_Topic",
+        "framework_hint": "Framework_Reference",
+        "unit_hint": "Unit"
+      },
+      "answered": 758,
+      "conflict_escalated": 123,
+      "missing_disclosure": 119,
+      "elapsed_seconds": 0.166,
+      "throughput_q_per_sec": 6024.1
+    }
+  }
+}
